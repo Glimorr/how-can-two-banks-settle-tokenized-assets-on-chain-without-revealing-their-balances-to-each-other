@@ -25,3 +25,5 @@ The fifth plan, [PROTOCOL-ADDENDUM-4.md](PROTOCOL-ADDENDUM-4.md), covers two ban
 
 11. **Why it came last.** Prividium Connect was missing from my comparison until I checked it once more that afternoon. The comparison now has nine options and not seven. Solana Confidential Balances was added at the same time, from its documentation.
 12. **Both runs followed the plan.** They used new chains, gave the same results and matched what I expected. Nothing changed after the plan.
+
+13. **One line changed after publishing.** Canton refused to start on GitHub's computers, because it asks for a fixed protocol version there. The start line in `scripts/canton/run.sh` now avoids that. No test and no result changed.

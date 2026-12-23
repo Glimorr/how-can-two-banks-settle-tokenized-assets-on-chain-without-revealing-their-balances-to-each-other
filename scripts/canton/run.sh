@@ -8,6 +8,7 @@ export DPM_HOME=$W/dpm PATH=$W/dpm/bin:$PATH TERM=${TERM:-xterm}
 [ -d canton ] || { curl -sSL -o canton.tgz "https://github.com/digital-asset/canton/releases/download/v$V/canton-open-source-$V.tar.gz"; mkdir canton; tar xzf canton.tgz -C canton --strip-components=1; }
 rm -rf project ready; mkdir project; cp -r "$HERE/daml" "$HERE/daml.yaml" project/; (cd project && dpm build)
 export DAR=$(find "$W/project" -name '*.dar' | head -1) READY=$W/ready
-canton/bin/canton daemon -c "$HERE/network.conf" --bootstrap "$HERE/start.canton" > console.log 2>&1 & PID=$!; trap 'kill $PID 2>/dev/null || true' EXIT
+# Canton asks for a fixed protocol version when it sees CI set. Without it, it picks its default, as in the published runs.
+env -u CI canton/bin/canton daemon -c "$HERE/network.conf" --bootstrap "$HERE/start.canton" > console.log 2>&1 & PID=$!; trap 'kill $PID 2>/dev/null || true' EXIT
 for i in $(seq 1 120); do [ -f "$READY" ] && break; kill -0 $PID || { tail -40 console.log; exit 1; }; sleep 2; done
 python3 -B "$HERE/run.py" "$OUT"
