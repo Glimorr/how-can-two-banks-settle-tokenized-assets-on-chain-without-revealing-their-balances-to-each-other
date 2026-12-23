@@ -1,0 +1,30 @@
+{
+ "finished": "2026-12-23T16:43:46.462Z",
+ "terms": {
+  "deposit": "4 USDr",
+  "trade": "1.37 USDr for 23 RLS",
+  "unfundable": "0.21 USDr for 50,000 RLS"
+ },
+ "refusals": {
+  "bankA": {
+   "asked": "9 USDr",
+   "message": "That's more than your shielded balance.",
+   "offerButtonActive": false
+  },
+  "bankB": {
+   "asked": "50,000 RLS",
+   "message": "That's more than your shielded balance.",
+   "acceptButtonActive": false
+  },
+  "whatBankASees": "You give 0.21 $USDr for 50,000 $RLS | To @glimorw4b2dbdb1 · 23 h 58 min left | Open | Edit | Take back"
+ },
+ "screens": {
+  "bankAShows": {
+   "left": true
+  },
+  "bankBShows": {
+   "bankALeft": false,
+   "payment": true
+  }
+ }
+}

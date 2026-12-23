@@ -1,0 +1,13 @@
+diff --git a/enygma_dvp/test/04_v2_dvp_deadline_test.go b/enygma_dvp/test/04_v2_dvp_deadline_test.go
+index 7ae75674..2dde5780 100644
+--- a/enygma_dvp/test/04_v2_dvp_deadline_test.go
++++ b/enygma_dvp/test/04_v2_dvp_deadline_test.go
+@@ -60,7 +60,7 @@ import (
+ // ── constants ─────────────────────────────────────────────────────────────────
+ 
+ const (
+-	dvpErc20Amount  = int64(50) // Alice delivers 50 USDT
++	dvpErc20Amount  = int64(100000000) // 100 with 6 decimals
+ 	dvpErc20TokenId = int64(0)  // ERC20 tokenId convention
+ 	dvpTicketAmount = int64(1)
+ 

@@ -1,0 +1,184 @@
+{
+ "utc": "2026-12-23T13:10:25.472Z",
+ "genesis": "0xf4578b53c7bf41f63441de5b20c6c5f11d8b14a34a860c6e5881d9b296dcdaf6",
+ "genesisTime": 1798031424,
+ "lastBlock": 111,
+ "rows": [
+  {
+   "design": "Cash pulled at settlement",
+   "failure": "control: valid trade first",
+   "bankBReceives": "settled, paid 100",
+   "bankABalance": "8337",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash pulled at settlement",
+   "failure": "not funded",
+   "bankBReceives": "ERC20InsufficientBalance(0x70997970C51812dc3A010C7d01b50e0d17dc79C8, 8337, 9000)",
+   "bankABalance": "8337",
+   "exactBalanceSeen": true
+  },
+  {
+   "design": "Cash pulled at settlement",
+   "failure": "control: valid trade after not funded",
+   "bankBReceives": "settled, paid 100",
+   "bankABalance": "8237",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash pulled at settlement",
+   "failure": "wrong price",
+   "bankBReceives": "NotReady()",
+   "bankABalance": "8237",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash pulled at settlement",
+   "failure": "control: valid trade after wrong price",
+   "bankBReceives": "settled, paid 100",
+   "bankABalance": "8137",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash pulled at settlement",
+   "failure": "expired",
+   "bankBReceives": "Expired()",
+   "bankABalance": "8137",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash pulled at settlement",
+   "failure": "control: valid trade after expired",
+   "bankBReceives": "settled, paid 100",
+   "bankABalance": "8037",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash pulled at settlement",
+   "failure": "cancelled",
+   "bankBReceives": "Cancelled()",
+   "bankABalance": "8037",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash pulled at settlement",
+   "failure": "control: valid trade after cancelled",
+   "bankBReceives": "settled, paid 100",
+   "bankABalance": "7937",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash pulled at settlement",
+   "failure": "control: valid trade to be sent twice",
+   "bankBReceives": "settled, paid 100",
+   "bankABalance": "7837",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash pulled at settlement",
+   "failure": "settled twice",
+   "bankBReceives": "AlreadySettled()",
+   "bankABalance": "7837",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash pulled at settlement",
+   "failure": "control: valid trade after settled twice",
+   "bankBReceives": "settled, paid 100",
+   "bankABalance": "7737",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash locked first",
+   "failure": "control: valid trade first",
+   "bankBReceives": "settled, paid 100",
+   "bankABalance": "8337",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash locked first",
+   "failure": "not funded",
+   "bankBReceives": "CashNotLocked()",
+   "bankABalance": "8337",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash locked first",
+   "failure": "not funded, seen by Bank A only",
+   "bankBReceives": "nothing",
+   "bankAReceives": "ERC20InsufficientBalance(0x70997970C51812dc3A010C7d01b50e0d17dc79C8, 8337, 9000)",
+   "bankABalance": "8337",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash locked first",
+   "failure": "control: valid trade after not funded",
+   "bankBReceives": "settled, paid 100",
+   "bankABalance": "8237",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash locked first",
+   "failure": "wrong price",
+   "bankBReceives": "CashNotLocked()",
+   "bankABalance": "8237",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash locked first",
+   "failure": "control: valid trade after wrong price",
+   "bankBReceives": "settled, paid 100",
+   "bankABalance": "8137",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash locked first",
+   "failure": "expired",
+   "bankBReceives": "Expired()",
+   "bankABalance": "8037",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash locked first",
+   "failure": "control: valid trade after expired",
+   "bankBReceives": "settled, paid 100",
+   "bankABalance": "8037",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash locked first",
+   "failure": "cancelled",
+   "bankBReceives": "Cancelled()",
+   "bankABalance": "8037",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash locked first",
+   "failure": "control: valid trade after cancelled",
+   "bankBReceives": "settled, paid 100",
+   "bankABalance": "7937",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash locked first",
+   "failure": "control: valid trade to be sent twice",
+   "bankBReceives": "settled, paid 100",
+   "bankABalance": "7837",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash locked first",
+   "failure": "settled twice",
+   "bankBReceives": "AlreadySettled()",
+   "bankABalance": "7837",
+   "exactBalanceSeen": false
+  },
+  {
+   "design": "Cash locked first",
+   "failure": "control: valid trade after settled twice",
+   "bankBReceives": "settled, paid 100",
+   "bankABalance": "7737",
+   "exactBalanceSeen": false
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "utc": "2026-12-23T12:37:11Z",
+ "head": 29897377,
+ "vault": "0x6980b68ba0e43636deca7335360a8c2915acdd40",
+ "offers": 86,
+ "accepted": 43,
+ "cancelled": 9,
+ "offersWithAcceptance": 43,
+ "offersWithCancellation": 9,
+ "offersStillOpenOrExpired": 34,
+ "both": 0,
+ "firstBlock": 25809053,
+ "lastBlock": 29897285,
+ "windowCheck": {
+  "from": 29648123,
+  "to": 29896480,
+  "endpoint": 78,
+  "explorer": 78,
+  "same": true
+ },
+ "own": {
+  "offer 0.37 USDr for 17 RLS": {
+   "tx": "0x47280b4140a4d9af0310f9b667e8f80583cbfacf545bec671815b1a49bd15ae9",
+   "inExplorerCount": true,
+   "calldataBytes": 12036,
+   "eventRecords": 15,
+   "amountReadable": {
+    "0.37": false,
+    "17": false
+   }
+  },
+  "accept 0.37 USDr for 17 RLS": {
+   "tx": "0x343135a7bbdefa12b3f59f781b0789899d3d3c8031ee8c57be2682fdc1881e07",
+   "inExplorerCount": true,
+   "calldataBytes": 5060,
+   "eventRecords": 18,
+   "amountReadable": {
+    "0.37": false,
+    "17": false
+   }
+  },
+  "offer 0.21 USDr for 11 RLS": {
+   "tx": "0xfa7b5d067d5c8642869cb0328165832a1997a6d576c274ee2b9c293977df09ea",
+   "inExplorerCount": true,
+   "calldataBytes": 12036,
+   "eventRecords": 15,
+   "amountReadable": {
+    "0.21": false,
+    "11": false
+   }
+  },
+  "cancel 0.21 USDr for 11 RLS": {
+   "tx": "0x2d7978e117262edf3dfb51884c6e60f75a6afab9604b892b06e0f6fab99cf657",
+   "inExplorerCount": true,
+   "calldataBytes": 3204,
+   "eventRecords": 13,
+   "amountReadable": {
+    "0.21": false,
+    "11": false
+   }
+  },
+  "control, public deposit by A": {
+   "tx": "0xdc9d15f39dc10e052d17e9c021906333d24a253a02b2fceade78f417577b7d9a",
+   "inExplorerCount": false,
+   "calldataBytes": 5732,
+   "eventRecords": 18,
+   "amountReadable": {},
+   "amountsReadInEvents": [
+    2.0,
+    20.16,
+    134.4,
+    154.56,
+    1000.0,
+    1323.4165321193193
+   ]
+  },
+  "control, public deposit by B": {
+   "tx": "0xd7b305ee68c597b8243ed7d64a0ea47d928083299271288f714f7afaae1c298f",
+   "inExplorerCount": false,
+   "calldataBytes": 2660,
+   "eventRecords": 12,
+   "amountReadable": {},
+   "amountsReadInEvents": [
+    7.0210728,
+    28.9717752,
+    46.807152,
+    53.8282248,
+    82.8,
+    1000.0,
+    1191.39,
+    1323.4165321193193
+   ]
+  }
+ }
+}

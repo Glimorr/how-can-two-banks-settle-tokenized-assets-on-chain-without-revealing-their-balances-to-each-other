@@ -1,0 +1,111 @@
+-- One trade between two banks, settled in two ways. Written for this test. It is not the Canton token standard.
+module Settlement where
+
+import DA.Action (when)
+
+template Cash
+  with issuer : Party; owner : Party; amount : Int
+  where
+    signatory issuer, owner
+    ensure amount > 0
+
+    -- The owner sets aside an exact amount. Only the issuer and the owner take part.
+    choice Split : (ContractId Cash, ContractId Cash)
+      with part : Int
+      controller owner
+      do assertMsg "not enough cash" (part < amount)
+         a <- create this with amount = part
+         b <- create this with amount = amount - part
+         pure (a, b)
+
+    choice Lock : ContractId LockedCash
+      with seller : Party; ref : Text
+      controller owner
+      do create LockedCash with issuer; owner; seller; amount; ref
+
+    -- Pays straight from the whole holding and creates the change in the same step.
+    choice PayPart : ContractId Cash
+      with to : Party; part : Int
+      controller owner, to
+      do assertMsg "not enough cash" (part <= amount)
+         when (part < amount) do
+           _ <- create this with amount = amount - part
+           pure ()
+         create this with owner = to; amount = part
+
+-- The issuer offers the asset and the bank accepts it, so both sign.
+template CashIssue
+  with issuer : Party; owner : Party; amount : Int
+  where
+    signatory issuer
+    observer owner
+    choice AcceptCash : ContractId Cash
+      controller owner
+      do create Cash with ..
+
+template BondIssue
+  with issuer : Party; owner : Party; bondId : Text
+  where
+    signatory issuer
+    observer owner
+    choice AcceptBond : ContractId Bond
+      controller owner
+      do create Bond with ..
+
+template LockedCash
+  with issuer : Party; owner : Party; seller : Party; amount : Int; ref : Text
+  where
+    signatory issuer, owner
+    observer seller
+    choice ReleaseCash : ContractId Cash
+      controller owner, seller
+      do create Cash with issuer; owner = seller; amount
+    choice UnlockCash : ContractId Cash
+      controller owner
+      do create Cash with issuer; owner; amount
+
+template Bond
+  with issuer : Party; owner : Party; bondId : Text
+  where
+    signatory issuer, owner
+    choice LockBond : ContractId LockedBond
+      with buyer : Party; ref : Text
+      controller owner
+      do create LockedBond with issuer; owner; buyer; bondId; ref
+
+template LockedBond
+  with issuer : Party; owner : Party; buyer : Party; bondId : Text; ref : Text
+  where
+    signatory issuer, owner
+    observer buyer
+    choice ReleaseBond : ContractId Bond
+      controller owner, buyer
+      do create Bond with issuer; owner = buyer; bondId
+
+template Offer
+  with buyer : Party; seller : Party; price : Int; bondId : Text; ref : Text
+  where
+    signatory buyer
+    observer seller
+    choice Accept : ContractId Trade
+      controller seller
+      do create Trade with ..
+
+template Trade
+  with buyer : Party; seller : Party; price : Int; bondId : Text; ref : Text
+  where
+    signatory buyer, seller
+    choice SettleFromHolding : (ContractId Cash, ContractId Bond)
+      with cash : ContractId Cash; bond : ContractId LockedBond
+      controller buyer
+      do c <- exercise cash PayPart with to = seller; part = price
+         b <- exercise bond ReleaseBond
+         pure (c, b)
+    choice SettleFromLocked : (ContractId Cash, ContractId Bond)
+      with cash : ContractId LockedCash; bond : ContractId LockedBond
+      controller buyer
+      do l <- fetch cash
+         assertMsg "wrong amount" (l.amount == price && l.ref == ref)
+         c <- exercise cash ReleaseCash
+         b <- exercise bond ReleaseBond
+         pure (c, b)

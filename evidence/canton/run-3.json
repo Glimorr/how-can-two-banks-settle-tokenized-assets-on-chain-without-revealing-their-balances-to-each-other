@@ -1,0 +1,2142 @@
+{
+ "utc": "2026-12-23T13:29:12Z",
+ "canton": "3.7.7",
+ "parties": {
+  "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+  "bankA": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+  "bankB": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+ },
+ "steps": [
+  {
+   "step": "T1: issue 8437 to Bank A",
+   "sentBy": "issuer",
+   "result": "done",
+   "updateId": "1220825fc2986b871b6a50ad88d6c484ca2e27967a36d6c710482af55c5b61e94f28",
+   "error": null
+  },
+  {
+   "step": "T1: accept",
+   "sentBy": "bankA",
+   "result": "done",
+   "updateId": "1220a0439f3441ca64cbe489b85320c9f79865ffff05854c26c116843ab137dc2da6",
+   "error": null
+  },
+  {
+   "step": "T1: issue bond T1-BOND1 to Bank B",
+   "sentBy": "issuer",
+   "result": "done",
+   "updateId": "1220f1b3144212b109c161e283f0d31c9e4eabaa40782f3d04d3fa7381282faa9001",
+   "error": null
+  },
+  {
+   "step": "T1: accept bond T1-BOND1",
+   "sentBy": "bankB",
+   "result": "done",
+   "updateId": "1220e5e24b0d9683cde7e91f82303e46cef594c641ea7b9aa735ad06aafa58053666",
+   "error": null
+  },
+  {
+   "step": "T1: issue bond T1-BOND2 to Bank B",
+   "sentBy": "issuer",
+   "result": "done",
+   "updateId": "1220dc5e48824ee1364bda14f909959f1844ce86cb14a3fa79ef065f66f115d90bb8",
+   "error": null
+  },
+  {
+   "step": "T1: accept bond T1-BOND2",
+   "sentBy": "bankB",
+   "result": "done",
+   "updateId": "1220c57f127552e2ba9db306885d3307f67ab0834dfe7f634d0ec1d4d4e0c218580e",
+   "error": null
+  },
+  {
+   "step": "T1-funded: offer 100 for T1-BOND1",
+   "sentBy": "bankA",
+   "result": "done",
+   "updateId": "1220d8a0c733e965a16d1602c320f54dc62b4df678abc70f257842c2cf14f169e880",
+   "error": null
+  },
+  {
+   "step": "T1-funded: accept offer",
+   "sentBy": "bankB",
+   "result": "done",
+   "updateId": "12204a9de9b8333e7ad33270b88064e5cba0be3bfe07ad79bcd76d29cdded4a953a3",
+   "error": null
+  },
+  {
+   "step": "T1-funded: lock bond",
+   "sentBy": "bankB",
+   "result": "done",
+   "updateId": "1220c73ab10b3cf00bc52440f49b0d9c5b8912857224faca8867a2df5e87b4afb7d6",
+   "error": null
+  },
+  {
+   "step": "T1: settle from the holding of 8437",
+   "sentBy": "bankA",
+   "result": "done",
+   "updateId": "12208a9801b9e59295e5c4ee8fcba4982f19a14e7bd0ac6fbe3eb825d1d5a1d332c2",
+   "error": null
+  },
+  {
+   "step": "T1-unfunded: offer 9000 for T1-BOND2",
+   "sentBy": "bankA",
+   "result": "done",
+   "updateId": "1220e54ccf401c9251d7039341d67edeaff180514df2cd6e4c17368f5c9c5c99991a",
+   "error": null
+  },
+  {
+   "step": "T1-unfunded: accept offer",
+   "sentBy": "bankB",
+   "result": "done",
+   "updateId": "1220292556ee14496869d9cceaa0ba830b925c1f060309beed6f430e06c18466ea7a",
+   "error": null
+  },
+  {
+   "step": "T1-unfunded: lock bond",
+   "sentBy": "bankB",
+   "result": "done",
+   "updateId": "12200d8304299870b60acbad751d2f1ff7c64f1fd0ed3fa50bb9152d5c7fdfffae7c",
+   "error": null
+  },
+  {
+   "step": "T1: try to pay 9000",
+   "sentBy": "bankA",
+   "result": "refused",
+   "updateId": null,
+   "error": {
+    "httpError": 400,
+    "body": "{\"code\":\"DAML_FAILURE\",\"cause\":\"Interpretation error: Error: User failure: UNHANDLED_EXCEPTION/DA.Exception.AssertionFailed:AssertionFailed (error category 9): not enough cash\",\"correlationId\":\"8337dc2c-3427-46f4-85d6-4c1572646587\",\"traceId\":\"926509bdbe47ed7e0a2109b5b68ec23d\",\"context\":{\"participant\":\"'bankA'\",\"error_id\":\"UNHANDLED_EXCEPTION/DA.Exception.AssertionFailed:AssertionFailed\",\"exercise_trace\":\"    in choice c67f3aa2:Settlement:Cash:PayPart on contract 00ef452b11 (#1)\\n    in choice c67f3aa2:Settlement:Trade:SettleFromHolding on contract 008d59b386 (#0)\\n    in exercise command c67f3aa2:Settlement:Trade:SettleFromHolding on contract 008d59b386.\\n\",\"category\":\"9\",\"tid\":\"926509bdbe47ed7e0a2109b5b68ec23d\",\"definite_answer\":\"false\",\"commands\":\"{readAs: [], deduplicationPeriod: {duration: 'PT168H'}, submittedAt: '2026-12-23T13:28:47.084521Z', submissionId: '8337dc2c-3427-46f4-85d6-4c1572646587', actAs: ['BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2'], commandId: 'c14-1798032527075475800', userId: 'w4', workflowId: }\"},\"resources\":[],\"errorCategory\":9,\"grpcCodeValue\":9,\"retryInfo\":null,\"definiteAnswer\":null}"
+   }
+  },
+  {
+   "step": "T1: move the rest away before the next case",
+   "sentBy": "bankA",
+   "result": "done",
+   "updateId": "122026608fb03b66de249ba8dff3f9165c18ff571d8a556aa3d5d670504ec8290bfb",
+   "error": null
+  },
+  {
+   "step": "T1: close out the 100",
+   "sentBy": "bankB",
+   "result": "done",
+   "updateId": "1220ccecd8ba79593a78105813c23c8e68374b028614b4e01f840ecc98e989128ad0",
+   "error": null
+  },
+  {
+   "step": "T2: issue 8437 to Bank A",
+   "sentBy": "issuer",
+   "result": "done",
+   "updateId": "1220486cc2bd9fe4650f64f739d89e178105b3b3a8e85b3072f419740fdbfbfe93dc",
+   "error": null
+  },
+  {
+   "step": "T2: accept",
+   "sentBy": "bankA",
+   "result": "done",
+   "updateId": "12200991c85bcc5d28dc15e5525bea841dea3636808d6a413d33df84bdacaa61bf8c",
+   "error": null
+  },
+  {
+   "step": "T2: issue bond T2-BOND1 to Bank B",
+   "sentBy": "issuer",
+   "result": "done",
+   "updateId": "1220022ef008c5e683eefbd3925cf49718def6adf8b49571d622305d164910416d53",
+   "error": null
+  },
+  {
+   "step": "T2: accept bond T2-BOND1",
+   "sentBy": "bankB",
+   "result": "done",
+   "updateId": "1220e693723e917e8599445d6f6a4a3e4e70af75785b5e79465fd160837c9e2fd315",
+   "error": null
+  },
+  {
+   "step": "T2: issue bond T2-BOND2 to Bank B",
+   "sentBy": "issuer",
+   "result": "done",
+   "updateId": "12204ddaad12c13b16be4571ba0bf759b4a9f2ced643ef6100fae77ce1db8ed54d05",
+   "error": null
+  },
+  {
+   "step": "T2: accept bond T2-BOND2",
+   "sentBy": "bankB",
+   "result": "done",
+   "updateId": "12205727eaeee7a792a055ca3c2bed667ba6476d476964e132aecabe4323aca4a111",
+   "error": null
+  },
+  {
+   "step": "T2-funded: offer 100 for T2-BOND1",
+   "sentBy": "bankA",
+   "result": "done",
+   "updateId": "1220752d58047f25c903c9b8166d9e45d229c54987b22f255c1f40d666f05578ad42",
+   "error": null
+  },
+  {
+   "step": "T2-funded: accept offer",
+   "sentBy": "bankB",
+   "result": "done",
+   "updateId": "1220be92745fb7ad4037f4770a4411cac411cd96f076d9369130983dace3eb43b697",
+   "error": null
+  },
+  {
+   "step": "T2-funded: lock bond",
+   "sentBy": "bankB",
+   "result": "done",
+   "updateId": "12202863b0df470392f80e5755e240b28976cbb1a8b929c7ec15b85e1d5f11803928",
+   "error": null
+  },
+  {
+   "step": "T2: set aside 100",
+   "sentBy": "bankA",
+   "result": "done",
+   "updateId": "122011dc503e2e8271b2ae658eca1d6f84e2218f07b97ff98cc8be239a8bfae12018",
+   "error": null
+  },
+  {
+   "step": "T2: lock 100",
+   "sentBy": "bankA",
+   "result": "done",
+   "updateId": "1220be0a203fdde2f5f72deee48b9564e2e0e19b47eacdef89d261bdb6e9102882c1",
+   "error": null
+  },
+  {
+   "step": "T2: settle from the locked 100",
+   "sentBy": "bankA",
+   "result": "done",
+   "updateId": "12208d2691ff136a0792fae87b672d742cff2902159b2957687fefca37dfb93bb780",
+   "error": null
+  },
+  {
+   "step": "T2-unfunded: offer 9000 for T2-BOND2",
+   "sentBy": "bankA",
+   "result": "done",
+   "updateId": "12200ca9d83a9aa5af5a2758f2c190f4ddd71aee745bcdb550ef92c54f8ddf66d512",
+   "error": null
+  },
+  {
+   "step": "T2-unfunded: accept offer",
+   "sentBy": "bankB",
+   "result": "done",
+   "updateId": "1220a175c5a2c3b5fcb119e9cf3a2cffa75f006c91e20cedba1634da91f70c116fb3",
+   "error": null
+  },
+  {
+   "step": "T2-unfunded: lock bond",
+   "sentBy": "bankB",
+   "result": "done",
+   "updateId": "12205e0ca85a7183b7d6d1a2db2fd6d051f8a9341a2fb3f05f8f375f3da5b5633e1f",
+   "error": null
+  },
+  {
+   "step": "T2: try to pay 9000",
+   "sentBy": "bankA",
+   "result": "refused",
+   "updateId": null,
+   "error": {
+    "httpError": 400,
+    "body": "{\"code\":\"DAML_FAILURE\",\"cause\":\"Interpretation error: Error: User failure: UNHANDLED_EXCEPTION/DA.Exception.AssertionFailed:AssertionFailed (error category 9): not enough cash\",\"correlationId\":\"00f142f4-cc9a-48be-ae55-d4a5086850f5\",\"traceId\":\"9c6797c0e2e6a95e953537cb7459b534\",\"context\":{\"participant\":\"'bankA'\",\"error_id\":\"UNHANDLED_EXCEPTION/DA.Exception.AssertionFailed:AssertionFailed\",\"exercise_trace\":\"    in choice c67f3aa2:Settlement:Cash:Split on contract 00a7382642 (#0)\\n    in exercise command c67f3aa2:Settlement:Cash:Split on contract 00a7382642.\\n\",\"category\":\"9\",\"tid\":\"9c6797c0e2e6a95e953537cb7459b534\",\"definite_answer\":\"false\",\"commands\":\"{readAs: [], deduplicationPeriod: {duration: 'PT168H'}, submittedAt: '2026-12-23T13:29:07.872452Z', submissionId: '00f142f4-cc9a-48be-ae55-d4a5086850f5', actAs: ['BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2'], commandId: 'c32-1798032547864746822', userId: 'w4', workflowId: }\"},\"resources\":[],\"errorCategory\":9,\"grpcCodeValue\":9,\"retryInfo\":null,\"definiteAnswer\":null}"
+   }
+  },
+  {
+   "step": "T2: move the rest away before the next case",
+   "sentBy": "bankA",
+   "result": "done",
+   "updateId": "122013ed839f213cfdd9cdf5eeb64cb00c5b08e1e3610a870d848ca852b3cc6ebf82",
+   "error": null
+  },
+  {
+   "step": "T2: close out the 100",
+   "sentBy": "bankB",
+   "result": "done",
+   "updateId": "122061ef0e261dc7f3eb76b12339ab4eec157d223fc29eb5bfa3f580717b31a5c9fd",
+   "error": null
+  }
+ ],
+ "results": [
+  {
+   "case": "paid from the whole holding",
+   "stage": "after trade 1 of 100 settled",
+   "bankAHolds": [
+    8337
+   ],
+   "bankBReads": {
+    "8437": 0,
+    "8337": 1,
+    "100": 4,
+    "9000": 0
+   },
+   "issuerReads": {
+    "8437": 2,
+    "8337": 1,
+    "100": 2,
+    "9000": 0
+   },
+   "bankBUpdates": 8,
+   "bankBRaw": [
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "1220f1b3144212b109c161e283f0d31c9e4eabaa40782f3d04d3fa7381282faa9001",
+        "commandId": "",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:35.195125Z",
+        "events": [
+         {
+          "CreatedEvent": {
+           "offset": 25,
+           "nodeId": 0,
+           "contractId": "007dfa58062b7e198417b5c8c9cdf99adf6eeea1fdcd2b3a4f79ba51f645d653aeca121220f4b0c9426feaa50804322cd3919923b138c22fecc740f32e3bf4d109f2e567be",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:BondIssue",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "bondId": "T1-BOND1"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "createdAt": "2026-12-23T13:28:35.195125Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 25,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-6da4ac3daf00889e6b07e7edb2b7979d-189986bcb2ad27a4-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:35.113213Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": null,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "1220e5e24b0d9683cde7e91f82303e46cef594c641ea7b9aa735ad06aafa58053666",
+        "commandId": "c4-1798032516156024408",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:36.167434Z",
+        "events": [
+         {
+          "ExercisedEvent": {
+           "offset": 27,
+           "nodeId": 0,
+           "contractId": "007dfa58062b7e198417b5c8c9cdf99adf6eeea1fdcd2b3a4f79ba51f645d653aeca121220f4b0c9426feaa50804322cd3919923b138c22fecc740f32e3bf4d109f2e567be",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:BondIssue",
+           "interfaceId": null,
+           "choice": "AcceptBond",
+           "choiceArgument": {},
+           "actingParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 1,
+           "exerciseResult": "001f5d162bb8700be593495a4363baab466a3241e12fad662e73660f199e3e4f39ca12122013022e69a55b5e4a9e3485534dd88e9640a1bd3abb606d51d624677b03be50f4",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 27,
+           "nodeId": 1,
+           "contractId": "001f5d162bb8700be593495a4363baab466a3241e12fad662e73660f199e3e4f39ca12122013022e69a55b5e4a9e3485534dd88e9640a1bd3abb606d51d624677b03be50f4",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Bond",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "bondId": "T1-BOND1"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [],
+           "createdAt": "2026-12-23T13:28:36.167434Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 27,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-33acec6c5aa4ab877eb2d8eb1ecc165f-e33609071e2397a9-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:36.073301Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": 0,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "1220dc5e48824ee1364bda14f909959f1844ce86cb14a3fa79ef065f66f115d90bb8",
+        "commandId": "",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:37.086521Z",
+        "events": [
+         {
+          "CreatedEvent": {
+           "offset": 30,
+           "nodeId": 0,
+           "contractId": "00d80bf68188b43d51d8712c1117dc5acee42919d529f284c5caff7c4fb20bd9f4ca12122097a3b356e94c609ab4c1bde5faee7281c20ec6213dd9a0bbcd1f7644b3db8469",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:BondIssue",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "bondId": "T1-BOND2"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "createdAt": "2026-12-23T13:28:37.086521Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 30,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-d7012e9a42eb97c0392b09e21d63abc4-3491c55848a932f0-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:37.033887Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": null,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "1220c57f127552e2ba9db306885d3307f67ab0834dfe7f634d0ec1d4d4e0c218580e",
+        "commandId": "c6-1798032518059372194",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:38.068541Z",
+        "events": [
+         {
+          "ExercisedEvent": {
+           "offset": 32,
+           "nodeId": 0,
+           "contractId": "00d80bf68188b43d51d8712c1117dc5acee42919d529f284c5caff7c4fb20bd9f4ca12122097a3b356e94c609ab4c1bde5faee7281c20ec6213dd9a0bbcd1f7644b3db8469",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:BondIssue",
+           "interfaceId": null,
+           "choice": "AcceptBond",
+           "choiceArgument": {},
+           "actingParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 1,
+           "exerciseResult": "000c8383c46ede14a50807d4b9a6ae96df07a7f542370fdf57436fe99a1c470f9aca121220d3473fc5c6a99ee69f46b5e0d93f2e4eb86c517038b8ffafbc23334f69003dd2",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 32,
+           "nodeId": 1,
+           "contractId": "000c8383c46ede14a50807d4b9a6ae96df07a7f542370fdf57436fe99a1c470f9aca121220d3473fc5c6a99ee69f46b5e0d93f2e4eb86c517038b8ffafbc23334f69003dd2",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Bond",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "bondId": "T1-BOND2"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [],
+           "createdAt": "2026-12-23T13:28:38.068541Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 32,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-60437edc37b07aa12658ea2c799d044c-b558ba2913cc9fb1-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:37.993875Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": 0,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "1220d8a0c733e965a16d1602c320f54dc62b4df678abc70f257842c2cf14f169e880",
+        "commandId": "",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:39.009191Z",
+        "events": [
+         {
+          "CreatedEvent": {
+           "offset": 35,
+           "nodeId": 0,
+           "contractId": "00850d72ea4e0382f3992c5f66f2b41786c9559293f5bac7dbbc90b1e34ba8ab62ca121220c822fa0739fde25357a824bc1cd7deec1b546c09df437bcf8ecdcf918ab3393c",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Offer",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "seller": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "price": "100",
+            "bondId": "T1-BOND1",
+            "ref": "T1-funded"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2"
+           ],
+           "observers": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "createdAt": "2026-12-23T13:28:39.009191Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 35,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-cbc352e7d4243a75b5e540910ea592a6-3918e2a3ba90bb90-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:38.954086Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": null,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "12204a9de9b8333e7ad33270b88064e5cba0be3bfe07ad79bcd76d29cdded4a953a3",
+        "commandId": "c8-1798032519976885880",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:39.986725Z",
+        "events": [
+         {
+          "ExercisedEvent": {
+           "offset": 37,
+           "nodeId": 0,
+           "contractId": "00850d72ea4e0382f3992c5f66f2b41786c9559293f5bac7dbbc90b1e34ba8ab62ca121220c822fa0739fde25357a824bc1cd7deec1b546c09df437bcf8ecdcf918ab3393c",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Offer",
+           "interfaceId": null,
+           "choice": "Accept",
+           "choiceArgument": {},
+           "actingParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 1,
+           "exerciseResult": "00f13c67d5d820d8bc3dd99370ac0bd25c3862f2e9cabdb8f3ecb7cf86a67d3fd5ca12122078ddf30f5cf24d88c62ad0eb1ddd7c977c94ce1194a35bf8cbc92545e154e827",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 37,
+           "nodeId": 1,
+           "contractId": "00f13c67d5d820d8bc3dd99370ac0bd25c3862f2e9cabdb8f3ecb7cf86a67d3fd5ca12122078ddf30f5cf24d88c62ad0eb1ddd7c977c94ce1194a35bf8cbc92545e154e827",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Trade",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "seller": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "price": "100",
+            "bondId": "T1-BOND1",
+            "ref": "T1-funded"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "observers": [],
+           "createdAt": "2026-12-23T13:28:39.986725Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 37,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-8fa743cf2b52601590654119d993d300-2ca99fba25ee098e-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:39.913656Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": 0,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "1220c73ab10b3cf00bc52440f49b0d9c5b8912857224faca8867a2df5e87b4afb7d6",
+        "commandId": "c9-1798032520941025873",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:40.951631Z",
+        "events": [
+         {
+          "ExercisedEvent": {
+           "offset": 40,
+           "nodeId": 0,
+           "contractId": "001f5d162bb8700be593495a4363baab466a3241e12fad662e73660f199e3e4f39ca12122013022e69a55b5e4a9e3485534dd88e9640a1bd3abb606d51d624677b03be50f4",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Bond",
+           "interfaceId": null,
+           "choice": "LockBond",
+           "choiceArgument": {
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "ref": "T1-funded"
+           },
+           "actingParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 1,
+           "exerciseResult": "0027ac45c11da69c94d9f3282d46cabb97ca53db686f8bf573c9d05843b84cbb6cca121220c239fbe097cfab578ddec0d0cb5a6399f4f01137771c83abfbcf5bb8e430b43f",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 40,
+           "nodeId": 1,
+           "contractId": "0027ac45c11da69c94d9f3282d46cabb97ca53db686f8bf573c9d05843b84cbb6cca121220c239fbe097cfab578ddec0d0cb5a6399f4f01137771c83abfbcf5bb8e430b43f",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:LockedBond",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "bondId": "T1-BOND1",
+            "ref": "T1-funded"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2"
+           ],
+           "createdAt": "2026-12-23T13:28:40.951631Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 40,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-86f0ac9f4cbd303869d258ddbc40ce20-5754dc1463c326ea-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:40.873249Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": 0,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "12208a9801b9e59295e5c4ee8fcba4982f19a14e7bd0ac6fbe3eb825d1d5a1d332c2",
+        "commandId": "",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:41.965405Z",
+        "events": [
+         {
+          "ExercisedEvent": {
+           "offset": 43,
+           "nodeId": 0,
+           "contractId": "00f13c67d5d820d8bc3dd99370ac0bd25c3862f2e9cabdb8f3ecb7cf86a67d3fd5ca12122078ddf30f5cf24d88c62ad0eb1ddd7c977c94ce1194a35bf8cbc92545e154e827",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Trade",
+           "interfaceId": null,
+           "choice": "SettleFromHolding",
+           "choiceArgument": {
+            "cash": "002807eedfd31c174e7a80a10244d7fd108681661eb697929eacb6ac15266bffc0ca121220f5af3c3c3d2ab518309ea6e3342e368132c5e2f7ec012037d7f54d659af2f94c",
+            "bond": "0027ac45c11da69c94d9f3282d46cabb97ca53db686f8bf573c9d05843b84cbb6cca121220c239fbe097cfab578ddec0d0cb5a6399f4f01137771c83abfbcf5bb8e430b43f"
+           },
+           "actingParties": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 5,
+           "exerciseResult": {
+            "_1": "002af675f73eb7034d6405ff42c4952165153c33d8f7eef783ec6fd6d211392877ca121220227632d0a7dc25172ffee26c6d22b7a8b369ba0f850daba1185d295081331e44",
+            "_2": "0041234009d582e7cee02decbf82e034c5423636ccf8b88a5f84174732439549f0ca1212205b7db9b9b1ab17f5f189f27bbaed64f0e2ce6d98a16bcf1a22ee76da1278a8d4"
+           },
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "ExercisedEvent": {
+           "offset": 43,
+           "nodeId": 1,
+           "contractId": "002807eedfd31c174e7a80a10244d7fd108681661eb697929eacb6ac15266bffc0ca121220f5af3c3c3d2ab518309ea6e3342e368132c5e2f7ec012037d7f54d659af2f94c",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Cash",
+           "interfaceId": null,
+           "choice": "PayPart",
+           "choiceArgument": {
+            "to": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "part": "100"
+           },
+           "actingParties": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 3,
+           "exerciseResult": "002af675f73eb7034d6405ff42c4952165153c33d8f7eef783ec6fd6d211392877ca121220227632d0a7dc25172ffee26c6d22b7a8b369ba0f850daba1185d295081331e44",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": false
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 43,
+           "nodeId": 2,
+           "contractId": "00ef452b11772961c7d275768d9707cf7f3ce683bfa63b5e1c74346c2c7790d91dca1212208e59022797d9aee488f9e9c6d9a2e3b636cc05b3f4e5bb34ae55b1fd67efe6ef",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Cash",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "amount": "8337"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [],
+           "createdAt": "2026-12-23T13:28:41.965405Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": false
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 43,
+           "nodeId": 3,
+           "contractId": "002af675f73eb7034d6405ff42c4952165153c33d8f7eef783ec6fd6d211392877ca121220227632d0a7dc25172ffee26c6d22b7a8b369ba0f850daba1185d295081331e44",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Cash",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "amount": "100"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [],
+           "createdAt": "2026-12-23T13:28:41.965405Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         },
+         {
+          "ExercisedEvent": {
+           "offset": 43,
+           "nodeId": 4,
+           "contractId": "0027ac45c11da69c94d9f3282d46cabb97ca53db686f8bf573c9d05843b84cbb6cca121220c239fbe097cfab578ddec0d0cb5a6399f4f01137771c83abfbcf5bb8e430b43f",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:LockedBond",
+           "interfaceId": null,
+           "choice": "ReleaseBond",
+           "choiceArgument": {},
+           "actingParties": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 5,
+           "exerciseResult": "0041234009d582e7cee02decbf82e034c5423636ccf8b88a5f84174732439549f0ca1212205b7db9b9b1ab17f5f189f27bbaed64f0e2ce6d98a16bcf1a22ee76da1278a8d4",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 43,
+           "nodeId": 5,
+           "contractId": "0041234009d582e7cee02decbf82e034c5423636ccf8b88a5f84174732439549f0ca1212205b7db9b9b1ab17f5f189f27bbaed64f0e2ce6d98a16bcf1a22ee76da1278a8d4",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Bond",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "bondId": "T1-BOND1"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [],
+           "createdAt": "2026-12-23T13:28:41.965405Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": false
+          }
+         }
+        ],
+        "offset": 43,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-dc53f9c8c867349e13693643ab474311-f35edac5b04ece8b-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:41.833268Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": null,
+        "transactionHash": null
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "case": "paid from the whole holding",
+   "stage": "trade 2 of 9000, not funded",
+   "bankAHolds": [
+    8337
+   ],
+   "bankBReads": {
+    "8437": 0,
+    "8337": 0,
+    "100": 0,
+    "9000": 2
+   },
+   "issuerReads": {
+    "8437": 0,
+    "8337": 0,
+    "100": 0,
+    "9000": 0
+   },
+   "bankBUpdates": 3,
+   "bankBRaw": [
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "1220e54ccf401c9251d7039341d67edeaff180514df2cd6e4c17368f5c9c5c99991a",
+        "commandId": "",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:44.192834Z",
+        "events": [
+         {
+          "CreatedEvent": {
+           "offset": 46,
+           "nodeId": 0,
+           "contractId": "004ca2c88be9571469225cf3eec9f2ad7780b44d23df76828a5e4ed660e9617e47ca12122032c8e2080fb70e3595fa2138665c4b7ae4a916cd2c5c47664c632f6fd19fff53",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Offer",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "seller": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "price": "9000",
+            "bondId": "T1-BOND2",
+            "ref": "T1-unfunded"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2"
+           ],
+           "observers": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "createdAt": "2026-12-23T13:28:44.192834Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 46,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-bd7daf7b284476cf035588ce97a4b240-d3afc6bbaa382a7f-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:44.031249Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": null,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "1220292556ee14496869d9cceaa0ba830b925c1f060309beed6f430e06c18466ea7a",
+        "commandId": "c12-1798032525092190433",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:45.100718Z",
+        "events": [
+         {
+          "ExercisedEvent": {
+           "offset": 48,
+           "nodeId": 0,
+           "contractId": "004ca2c88be9571469225cf3eec9f2ad7780b44d23df76828a5e4ed660e9617e47ca12122032c8e2080fb70e3595fa2138665c4b7ae4a916cd2c5c47664c632f6fd19fff53",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Offer",
+           "interfaceId": null,
+           "choice": "Accept",
+           "choiceArgument": {},
+           "actingParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 1,
+           "exerciseResult": "008d59b386b46d4c78b5d14b0aba518644b02dd8b4502371d790846e4374df8db9ca12122061b1b0b358a69f6911f505cb54af14de3f974c1538780c404850323d488e08b8",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 48,
+           "nodeId": 1,
+           "contractId": "008d59b386b46d4c78b5d14b0aba518644b02dd8b4502371d790846e4374df8db9ca12122061b1b0b358a69f6911f505cb54af14de3f974c1538780c404850323d488e08b8",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Trade",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "seller": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "price": "9000",
+            "bondId": "T1-BOND2",
+            "ref": "T1-unfunded"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "observers": [],
+           "createdAt": "2026-12-23T13:28:45.100718Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 48,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-28fbd34bafff5d5b97ca4ffa0b2375fc-0e7a503eceb840ae-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:45.032888Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": 0,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "12200d8304299870b60acbad751d2f1ff7c64f1fd0ed3fa50bb9152d5c7fdfffae7c",
+        "commandId": "c13-1798032526062685017",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:46.071609Z",
+        "events": [
+         {
+          "ExercisedEvent": {
+           "offset": 51,
+           "nodeId": 0,
+           "contractId": "000c8383c46ede14a50807d4b9a6ae96df07a7f542370fdf57436fe99a1c470f9aca121220d3473fc5c6a99ee69f46b5e0d93f2e4eb86c517038b8ffafbc23334f69003dd2",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Bond",
+           "interfaceId": null,
+           "choice": "LockBond",
+           "choiceArgument": {
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "ref": "T1-unfunded"
+           },
+           "actingParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 1,
+           "exerciseResult": "003dc6b6eaefadd741f9f1c1687e87dcf6a92d3f8a199a65b6fcbbc23cfe80689dca12122027776e854565508bbdf74cbeff2d4ca51d002799f242ae4989b95d0577e0555f",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 51,
+           "nodeId": 1,
+           "contractId": "003dc6b6eaefadd741f9f1c1687e87dcf6a92d3f8a199a65b6fcbbc23cfe80689dca12122027776e854565508bbdf74cbeff2d4ca51d002799f242ae4989b95d0577e0555f",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:LockedBond",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "bondId": "T1-BOND2",
+            "ref": "T1-unfunded"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2"
+           ],
+           "createdAt": "2026-12-23T13:28:46.071609Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 51,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-d29fa79aa354bb25222cca068a187d2b-2e9dc5dcb45d64e0-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:45.994006Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": 0,
+        "transactionHash": null
+       }
+      }
+     }
+    }
+   ],
+   "bankBUpdatesAfterTheAttempt": 0
+  },
+  {
+   "case": "exact amount set aside first",
+   "stage": "after trade 1 of 100 settled",
+   "bankAHolds": [
+    8337
+   ],
+   "bankBReads": {
+    "8437": 0,
+    "8337": 0,
+    "100": 4,
+    "9000": 0
+   },
+   "issuerReads": {
+    "8437": 2,
+    "8337": 1,
+    "100": 4,
+    "9000": 0
+   },
+   "bankBUpdates": 9,
+   "bankBRaw": [
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "1220022ef008c5e683eefbd3925cf49718def6adf8b49571d622305d164910416d53",
+        "commandId": "",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:54.040010Z",
+        "events": [
+         {
+          "CreatedEvent": {
+           "offset": 57,
+           "nodeId": 0,
+           "contractId": "00c8e1dc03b4c6f9760399e049ee10f1a80321b6c33f0ce8284c305761349cc852ca12122096bdf70e497aa74a4e0a71ef184f4dfbbf7c0b0a367d700726f4537f936dad6c",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:BondIssue",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "bondId": "T2-BOND1"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "createdAt": "2026-12-23T13:28:54.040010Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 57,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-7416d42b9ae4fc5a6f25dae4ba988719-3bb13a8834193a34-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:53.992949Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": null,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "1220e693723e917e8599445d6f6a4a3e4e70af75785b5e79465fd160837c9e2fd315",
+        "commandId": "c20-1798032535011304608",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:55.019956Z",
+        "events": [
+         {
+          "ExercisedEvent": {
+           "offset": 59,
+           "nodeId": 0,
+           "contractId": "00c8e1dc03b4c6f9760399e049ee10f1a80321b6c33f0ce8284c305761349cc852ca12122096bdf70e497aa74a4e0a71ef184f4dfbbf7c0b0a367d700726f4537f936dad6c",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:BondIssue",
+           "interfaceId": null,
+           "choice": "AcceptBond",
+           "choiceArgument": {},
+           "actingParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 1,
+           "exerciseResult": "0026d201552539d3084f0adba037aeeb1ffb7db98fbf22dcc702c9f6e30f5ae296ca121220374e9155cfeb43808e80b92889b0ac178d2464ae5a96d5ff15f84dbb041b4a88",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 59,
+           "nodeId": 1,
+           "contractId": "0026d201552539d3084f0adba037aeeb1ffb7db98fbf22dcc702c9f6e30f5ae296ca121220374e9155cfeb43808e80b92889b0ac178d2464ae5a96d5ff15f84dbb041b4a88",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Bond",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "bondId": "T2-BOND1"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [],
+           "createdAt": "2026-12-23T13:28:55.019956Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 59,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-14ad84e426c34961e627eb1a628d1faa-d7f65e631db9b119-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:54.953461Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": 0,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "12204ddaad12c13b16be4571ba0bf759b4a9f2ced643ef6100fae77ce1db8ed54d05",
+        "commandId": "",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:55.953838Z",
+        "events": [
+         {
+          "CreatedEvent": {
+           "offset": 62,
+           "nodeId": 0,
+           "contractId": "00c1dbc326e43cea3adb6f239525f5d4933a631476bd83f2511be7507c5da9a22fca1212209a335db5deec0851f129af40003ca5070fc7f0476779b1ed0096cb85417247fd",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:BondIssue",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "bondId": "T2-BOND2"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "createdAt": "2026-12-23T13:28:55.953838Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 62,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-bb7e9b2458661a430cf8995482e5b99e-792a5e944b06bf25-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:55.912901Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": null,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "12205727eaeee7a792a055ca3c2bed667ba6476d476964e132aecabe4323aca4a111",
+        "commandId": "c22-1798032536935197003",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:56.944031Z",
+        "events": [
+         {
+          "ExercisedEvent": {
+           "offset": 64,
+           "nodeId": 0,
+           "contractId": "00c1dbc326e43cea3adb6f239525f5d4933a631476bd83f2511be7507c5da9a22fca1212209a335db5deec0851f129af40003ca5070fc7f0476779b1ed0096cb85417247fd",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:BondIssue",
+           "interfaceId": null,
+           "choice": "AcceptBond",
+           "choiceArgument": {},
+           "actingParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 1,
+           "exerciseResult": "001c33adf6b9843acb956f82f863dbb98dafc89ad4f59925ad732c891b15ff8196ca121220ddf6392aff995b64f2c17a54fc808785321e737269496ef78e55478ca44d1d53",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 64,
+           "nodeId": 1,
+           "contractId": "001c33adf6b9843acb956f82f863dbb98dafc89ad4f59925ad732c891b15ff8196ca121220ddf6392aff995b64f2c17a54fc808785321e737269496ef78e55478ca44d1d53",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Bond",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "bondId": "T2-BOND2"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [],
+           "createdAt": "2026-12-23T13:28:56.944031Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 64,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-4b7e1606e42530f038954fa7ed7d99a0-197a57b1ac870ef5-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:56.872937Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": 0,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "1220752d58047f25c903c9b8166d9e45d229c54987b22f255c1f40d666f05578ad42",
+        "commandId": "",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:57.879079Z",
+        "events": [
+         {
+          "CreatedEvent": {
+           "offset": 67,
+           "nodeId": 0,
+           "contractId": "003992e391fe1cd77811e93de5fcf0dd043ada56d941154e81d19a59121f6becf5ca1212207806fd7db9731b085c8720693b3133ac8a0e463bb27a8a0a19508b7173b0ace0",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Offer",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "seller": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "price": "100",
+            "bondId": "T2-BOND1",
+            "ref": "T2-funded"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2"
+           ],
+           "observers": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "createdAt": "2026-12-23T13:28:57.879079Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 67,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-69051e33a7e8d502f99559405a18b2bc-8137657fe59008f1-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:57.833468Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": null,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "1220be92745fb7ad4037f4770a4411cac411cd96f076d9369130983dace3eb43b697",
+        "commandId": "c24-1798032538852929299",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:58.862378Z",
+        "events": [
+         {
+          "ExercisedEvent": {
+           "offset": 69,
+           "nodeId": 0,
+           "contractId": "003992e391fe1cd77811e93de5fcf0dd043ada56d941154e81d19a59121f6becf5ca1212207806fd7db9731b085c8720693b3133ac8a0e463bb27a8a0a19508b7173b0ace0",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Offer",
+           "interfaceId": null,
+           "choice": "Accept",
+           "choiceArgument": {},
+           "actingParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 1,
+           "exerciseResult": "00aef07d1263fd24ab405d1c402fbde471eadd7ff657704c6dcdf03f4546c039a7ca12122066cf80c89f4823b567702ee4b126ec46d53a222478b6dcef7c7ae9a6d6bfb928",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 69,
+           "nodeId": 1,
+           "contractId": "00aef07d1263fd24ab405d1c402fbde471eadd7ff657704c6dcdf03f4546c039a7ca12122066cf80c89f4823b567702ee4b126ec46d53a222478b6dcef7c7ae9a6d6bfb928",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Trade",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "seller": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "price": "100",
+            "bondId": "T2-BOND1",
+            "ref": "T2-funded"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "observers": [],
+           "createdAt": "2026-12-23T13:28:58.862378Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 69,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-314e502de53aaac80661afcdc858e2b2-54666d0d02b00ebc-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:58.792914Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": 0,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "12202863b0df470392f80e5755e240b28976cbb1a8b929c7ec15b85e1d5f11803928",
+        "commandId": "c25-1798032539817075897",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:28:59.826975Z",
+        "events": [
+         {
+          "ExercisedEvent": {
+           "offset": 72,
+           "nodeId": 0,
+           "contractId": "0026d201552539d3084f0adba037aeeb1ffb7db98fbf22dcc702c9f6e30f5ae296ca121220374e9155cfeb43808e80b92889b0ac178d2464ae5a96d5ff15f84dbb041b4a88",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Bond",
+           "interfaceId": null,
+           "choice": "LockBond",
+           "choiceArgument": {
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "ref": "T2-funded"
+           },
+           "actingParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 1,
+           "exerciseResult": "00ada5cf75c96095abcf54c9f1b3f5b7c9d52e1562ab78aa33fd3ace22a77b68e5ca121220f2fc6d55552fe67a82d5d95e546ce44bf3a4c0e71ffbccfb771947e1c4c066fa",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 72,
+           "nodeId": 1,
+           "contractId": "00ada5cf75c96095abcf54c9f1b3f5b7c9d52e1562ab78aa33fd3ace22a77b68e5ca121220f2fc6d55552fe67a82d5d95e546ce44bf3a4c0e71ffbccfb771947e1c4c066fa",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:LockedBond",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "bondId": "T2-BOND1",
+            "ref": "T2-funded"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2"
+           ],
+           "createdAt": "2026-12-23T13:28:59.826975Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 72,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-c7d691da8bf664afa33fa6f0d2e3b9a0-b09d541cffd90e3d-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:28:59.753338Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": 0,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "1220be0a203fdde2f5f72deee48b9564e2e0e19b47eacdef89d261bdb6e9102882c1",
+        "commandId": "",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:29:01.745811Z",
+        "events": [
+         {
+          "CreatedEvent": {
+           "offset": 75,
+           "nodeId": 0,
+           "contractId": "009de881f8c7f23f83dc8b47727ccbdb9fdf83632cb58c8e7803c794c3b0c080c1ca121220d8c5c6e617d0fcf66cf8382043e9f05361d68588f3b6e8964f31513d3907caf4",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:LockedCash",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "seller": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "amount": "100",
+            "ref": "T2-funded"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "createdAt": "2026-12-23T13:29:01.745811Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 75,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-dab6315b327124cc259c0c781d09c3c9-839ed37644c0aec0-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:29:01.673813Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": null,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "12208d2691ff136a0792fae87b672d742cff2902159b2957687fefca37dfb93bb780",
+        "commandId": "",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:29:02.697644Z",
+        "events": [
+         {
+          "ExercisedEvent": {
+           "offset": 77,
+           "nodeId": 0,
+           "contractId": "00aef07d1263fd24ab405d1c402fbde471eadd7ff657704c6dcdf03f4546c039a7ca12122066cf80c89f4823b567702ee4b126ec46d53a222478b6dcef7c7ae9a6d6bfb928",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Trade",
+           "interfaceId": null,
+           "choice": "SettleFromLocked",
+           "choiceArgument": {
+            "cash": "009de881f8c7f23f83dc8b47727ccbdb9fdf83632cb58c8e7803c794c3b0c080c1ca121220d8c5c6e617d0fcf66cf8382043e9f05361d68588f3b6e8964f31513d3907caf4",
+            "bond": "00ada5cf75c96095abcf54c9f1b3f5b7c9d52e1562ab78aa33fd3ace22a77b68e5ca121220f2fc6d55552fe67a82d5d95e546ce44bf3a4c0e71ffbccfb771947e1c4c066fa"
+           },
+           "actingParties": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 5,
+           "exerciseResult": {
+            "_1": "0057fe119bf2a95d677fe2d4416cfe95e2b50cdd12dd777ab133397f450741dbf0ca121220d0429f99f506c97e526efdc4197563b60509cae95bb4ac09ca514b1bf1657b94",
+            "_2": "00c6862d4e8e9aa2ba15b2939c2366f9c3f39be4ed8d35f918885cc6758237d04aca1212202c091c2b74bc0264f504c183f47a85c59e5a29a47c3a4242ae5da5c5f83dc52d"
+           },
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "ExercisedEvent": {
+           "offset": 77,
+           "nodeId": 2,
+           "contractId": "009de881f8c7f23f83dc8b47727ccbdb9fdf83632cb58c8e7803c794c3b0c080c1ca121220d8c5c6e617d0fcf66cf8382043e9f05361d68588f3b6e8964f31513d3907caf4",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:LockedCash",
+           "interfaceId": null,
+           "choice": "ReleaseCash",
+           "choiceArgument": {},
+           "actingParties": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 3,
+           "exerciseResult": "0057fe119bf2a95d677fe2d4416cfe95e2b50cdd12dd777ab133397f450741dbf0ca121220d0429f99f506c97e526efdc4197563b60509cae95bb4ac09ca514b1bf1657b94",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 77,
+           "nodeId": 3,
+           "contractId": "0057fe119bf2a95d677fe2d4416cfe95e2b50cdd12dd777ab133397f450741dbf0ca121220d0429f99f506c97e526efdc4197563b60509cae95bb4ac09ca514b1bf1657b94",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Cash",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "amount": "100"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [],
+           "createdAt": "2026-12-23T13:29:02.697644Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         },
+         {
+          "ExercisedEvent": {
+           "offset": 77,
+           "nodeId": 4,
+           "contractId": "00ada5cf75c96095abcf54c9f1b3f5b7c9d52e1562ab78aa33fd3ace22a77b68e5ca121220f2fc6d55552fe67a82d5d95e546ce44bf3a4c0e71ffbccfb771947e1c4c066fa",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:LockedBond",
+           "interfaceId": null,
+           "choice": "ReleaseBond",
+           "choiceArgument": {},
+           "actingParties": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 5,
+           "exerciseResult": "00c6862d4e8e9aa2ba15b2939c2366f9c3f39be4ed8d35f918885cc6758237d04aca1212202c091c2b74bc0264f504c183f47a85c59e5a29a47c3a4242ae5da5c5f83dc52d",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 77,
+           "nodeId": 5,
+           "contractId": "00c6862d4e8e9aa2ba15b2939c2366f9c3f39be4ed8d35f918885cc6758237d04aca1212202c091c2b74bc0264f504c183f47a85c59e5a29a47c3a4242ae5da5c5f83dc52d",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Bond",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "bondId": "T2-BOND1"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [],
+           "createdAt": "2026-12-23T13:29:02.697644Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": false
+          }
+         }
+        ],
+        "offset": 77,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-69eb97412dbe4d014ea7d5085b7dba09-aec24939411a070c-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:29:02.632970Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": null,
+        "transactionHash": null
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "case": "exact amount set aside first",
+   "stage": "trade 2 of 9000, not funded",
+   "bankAHolds": [
+    8337
+   ],
+   "bankBReads": {
+    "8437": 0,
+    "8337": 0,
+    "100": 0,
+    "9000": 2
+   },
+   "issuerReads": {
+    "8437": 0,
+    "8337": 0,
+    "100": 0,
+    "9000": 0
+   },
+   "bankBUpdates": 3,
+   "bankBRaw": [
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "12200ca9d83a9aa5af5a2758f2c190f4ddd71aee745bcdb550ef92c54f8ddf66d512",
+        "commandId": "",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:29:04.956860Z",
+        "events": [
+         {
+          "CreatedEvent": {
+           "offset": 80,
+           "nodeId": 0,
+           "contractId": "003abdde3335bf54dccdbe1bca36a2be92f3343cb165d7c2b2fa8dcbe038171415ca1212203eee2771098062faad8f2531e5c9d8a5adc15d1b0156f2ac5037f14a28a41aac",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Offer",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "seller": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "price": "9000",
+            "bondId": "T2-BOND2",
+            "ref": "T2-unfunded"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2"
+           ],
+           "observers": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "createdAt": "2026-12-23T13:29:04.956860Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 80,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-1c1f0a131a1689f86977f1c6b2771ac0-9cb5a33589774051-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:29:04.841108Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": null,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "1220a175c5a2c3b5fcb119e9cf3a2cffa75f006c91e20cedba1634da91f70c116fb3",
+        "commandId": "c30-1798032545886187315",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:29:05.894109Z",
+        "events": [
+         {
+          "ExercisedEvent": {
+           "offset": 82,
+           "nodeId": 0,
+           "contractId": "003abdde3335bf54dccdbe1bca36a2be92f3343cb165d7c2b2fa8dcbe038171415ca1212203eee2771098062faad8f2531e5c9d8a5adc15d1b0156f2ac5037f14a28a41aac",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Offer",
+           "interfaceId": null,
+           "choice": "Accept",
+           "choiceArgument": {},
+           "actingParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 1,
+           "exerciseResult": "00a4ddf000130d65f18a6e8f0f7f0a26a50e54e316f9d4f40e88666631abddf3aaca1212200d7d24df5e380816bdb92b6f4a289bf7a6db42618ee5487ee6415a9ee4265abc",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 82,
+           "nodeId": 1,
+           "contractId": "00a4ddf000130d65f18a6e8f0f7f0a26a50e54e316f9d4f40e88666631abddf3aaca1212200d7d24df5e380816bdb92b6f4a289bf7a6db42618ee5487ee6415a9ee4265abc",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Trade",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "seller": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "price": "9000",
+            "bondId": "T2-BOND2",
+            "ref": "T2-unfunded"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "observers": [],
+           "createdAt": "2026-12-23T13:29:05.894109Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 82,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-f6d017c4798afbf6297bf5d0ef60f671-b46046f80dfd46c1-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:29:05.832399Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": 0,
+        "transactionHash": null
+       }
+      }
+     }
+    },
+    {
+     "update": {
+      "Transaction": {
+       "value": {
+        "updateId": "12205e0ca85a7183b7d6d1a2db2fd6d051f8a9341a2fb3f05f8f375f3da5b5633e1f",
+        "commandId": "c31-1798032546848843919",
+        "workflowId": "",
+        "effectiveAt": "2026-12-23T13:29:06.859309Z",
+        "events": [
+         {
+          "ExercisedEvent": {
+           "offset": 85,
+           "nodeId": 0,
+           "contractId": "001c33adf6b9843acb956f82f863dbb98dafc89ad4f59925ad732c891b15ff8196ca121220ddf6392aff995b64f2c17a54fc808785321e737269496ef78e55478ca44d1d53",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:Bond",
+           "interfaceId": null,
+           "choice": "LockBond",
+           "choiceArgument": {
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "ref": "T2-unfunded"
+           },
+           "actingParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "consuming": true,
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "lastDescendantNodeId": 1,
+           "exerciseResult": "00537cd50a8139e27e483484c098ba13e1e374e760a8cbf80d4d9c190a47adc2efca121220ff656c4e7cc42d1a483413ca416b1848e6d2a66ca6c050fcb10e96d4a8b146a9",
+           "packageName": "two-bank-settlement",
+           "implementedInterfaces": [],
+           "acsDelta": true
+          }
+         },
+         {
+          "CreatedEvent": {
+           "offset": 85,
+           "nodeId": 1,
+           "contractId": "00537cd50a8139e27e483484c098ba13e1e374e760a8cbf80d4d9c190a47adc2efca121220ff656c4e7cc42d1a483413ca416b1848e6d2a66ca6c050fcb10e96d4a8b146a9",
+           "templateId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e:Settlement:LockedBond",
+           "contractKey": null,
+           "contractKeyHash": "",
+           "createArgument": {
+            "issuer": "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564",
+            "owner": "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "buyer": "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2",
+            "bondId": "T2-BOND2",
+            "ref": "T2-unfunded"
+           },
+           "createdEventBlob": "",
+           "interfaceViews": [],
+           "witnessParties": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4"
+           ],
+           "signatories": [
+            "BankB::1220f54ace1d800c585dd08d48e89129404b7ea0d1fb9a8883d3efa36fda53c913d4",
+            "CashIssuer::12206bc28ae610919b8bcf7b61b75b227988e659feb061123177d045ae16d9f44564"
+           ],
+           "observers": [
+            "BankA::1220863c56b7689771760538a9d9358e831e27e5fa0583fdd7bf68c6032e82b08da2"
+           ],
+           "createdAt": "2026-12-23T13:29:06.859309Z",
+           "packageName": "two-bank-settlement",
+           "representativePackageId": "c67f3aa248657d5adfe27980417c2ce518b471f6d74713f7ac0e694d6cd9118e",
+           "acsDelta": true
+          }
+         }
+        ],
+        "offset": 85,
+        "synchronizerId": "local::12203efbe3715de0c202599c91d6cdc9882743c231571cf1afd74c9ee25e45d339e2",
+        "traceContext": {
+         "traceparent": "00-49c238503c25f8633116b57c05310c24-2afab67632e22e90-03",
+         "tracestate": null
+        },
+        "recordTime": "2026-12-23T13:29:06.793001Z",
+        "externalTransactionHash": null,
+        "paidTrafficCost": 0,
+        "transactionHash": null
+       }
+      }
+     }
+    }
+   ],
+   "bankBUpdatesAfterTheAttempt": 0
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "accounts": {
+  "A": {
+   "name": "glimorw4abf54a3",
+   "address": "0x902F1C809cdA13D6423E2819F57c073C91bd85CF"
+  },
+  "B": {
+   "name": "glimorw4b26c853",
+   "address": "0x329E0A1D9f31F40af8eaDA9dB1c741e0388297A0"
+  }
+ },
+ "transactions": [
+  {
+   "what": "deposit of 4 USDr",
+   "bank": "A",
+   "hash": "0x93b79bca3961191af97af499e137dcd0c15c32a94d4826140d6f1ad03d04c8c0",
+   "amounts": {
+    "4 USDr": "4"
+   },
+   "control": true
+  },
+  {
+   "what": "offer of 1.37 USDr for 23 RLS",
+   "bank": "A",
+   "hash": "0xeef5cb5ea75e395f63ec2e43746b4bc3a1043337e63b1a11e949b94f3d059d21",
+   "amounts": {
+    "1.37 USDr": "1.37",
+    "23 RLS": "23",
+    "2.63 USDr left": "2.63",
+    "4 USDr held": "4"
+   }
+  },
+  {
+   "what": "acceptance of the swap",
+   "bank": "B",
+   "hash": "0xd94b98a99d5b8465790bf12387551b689db30b70b79c101527e71a0672107dff",
+   "amounts": {
+    "1.37 USDr": "1.37",
+    "23 RLS": "23",
+    "2.63 USDr left": "2.63",
+    "4 USDr held": "4"
+   }
+  }
+ ]
+}

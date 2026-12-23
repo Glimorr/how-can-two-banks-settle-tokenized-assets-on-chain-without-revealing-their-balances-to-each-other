@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: If you use this research, please cite it as below.
+title: How can two banks settle tokenized assets on-chain without revealing their balances to each other?
+authors:
+  - name: Glimor
+date-released: 2026-12-23
+type: dataset
+url: https://github.com/Glimorr/how-can-two-banks-settle-tokenized-assets-on-chain-without-revealing-their-balances-to-each-other
+abstract: Two banks can settle tokenized assets on-chain without showing each other their balances if the buyer locks only the trade amount, proves that the lock is funded without showing the rest, and both sides change hands in one step. Nine options are compared and the same trade is tested on Canton, Paladin, Rayls and two separate chains.
+keywords:
+  - tokenized assets
+  - delivery versus payment
+  - bank settlement
+  - balance privacy
+  - Rayls
+  - Canton Network
+  - Prividium Connect

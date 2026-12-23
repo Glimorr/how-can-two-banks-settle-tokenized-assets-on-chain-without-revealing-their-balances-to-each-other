@@ -1,0 +1,1499 @@
+{
+ "utc": "2026-12-23T12:28:04Z",
+ "asker": "0x000000000000000000000000000000000000dEaD",
+ "registry": "0xeb5015fF021DB115aCe010f23F55C2591059bBA0",
+ "tokens": [
+  {
+   "chain": "ethereum",
+   "block": 26693034,
+   "blockHash": "0xe48b4e9331427b25d4dbcbcf50a79575834c7d5358debc4243cbce88732171c3",
+   "blockTime": 1798028207,
+   "kind": "open",
+   "token": "0xb2906cCED1b2c8330480414CeFA1eb52bDBd73A3",
+   "name": "JPMD",
+   "symbol": "JPMD",
+   "holderSource": "recent transfer records",
+   "holdersCountExplorer": null,
+   "asked": 0,
+   "nonZeroAnswers": 0,
+   "providersAgree": 0,
+   "rows": [],
+   "registryValid": null
+  },
+  {
+   "chain": "ethereum",
+   "block": 26693034,
+   "blockHash": "0xe48b4e9331427b25d4dbcbcf50a79575834c7d5358debc4243cbce88732171c3",
+   "blockTime": 1798028207,
+   "kind": "open",
+   "token": "0x7712c34205737192402172409a8F7ccef8aA2AEc",
+   "name": "BlackRock USD Institutional Digital Liquidity Fund",
+   "symbol": "BUIDL",
+   "holderSource": "recent transfer records",
+   "holdersCountExplorer": null,
+   "asked": 34,
+   "nonZeroAnswers": 31,
+   "providersAgree": 34,
+   "rows": [
+    {
+     "address": "0x77021d475e36b3ab1921a0e3a8380f069d3263de",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000027508b70",
+      "0x0000000000000000000000000000000000000000000000000000000027508b70"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xc7125da07a7110049ecc68f43bf10de4d45ca84e",
+     "answers": [
+      "0x000000000000000000000000000000000000000000000000000000dc1bf4a004",
+      "0x000000000000000000000000000000000000000000000000000000dc1bf4a004"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x026baf4fc586f86e277e593464e4269a6195b1d2",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000000000000000000000000000"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x713742701e5aec2e31c272705d85aa8c3a51a258",
+     "answers": [
+      "0x00000000000000000000000000000000000000000000000000001cee69e29090",
+      "0x00000000000000000000000000000000000000000000000000001cee69e29090"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xc0d9ed97ccdfca762b1bbeb40c9c7679a7290e43",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000050cccdb71c0",
+      "0x0000000000000000000000000000000000000000000000000000050cccdb71c0"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xed71aa0da4fdba512ffa398fcff9db8c49a5cf72",
+     "answers": [
+      "0x00000000000000000000000000000000000000000000000000003249a75e3350",
+      "0x00000000000000000000000000000000000000000000000000003249a75e3350"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xa53c718b5a14369434d84cef5bb83d110a0a005e",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000258f44ca0",
+      "0x0000000000000000000000000000000000000000000000000000000258f44ca0"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x41d7d4d3352b2c7f2d65244320cb9bdbaa41deb4",
+     "answers": [
+      "0x000000000000000000000000000000000000000000000000000002d12fa93a00",
+      "0x000000000000000000000000000000000000000000000000000002d12fa93a00"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x8613c69abfbb7b619e9fae24cf8c739508d88ef1",
+     "answers": [
+      "0x000000000000000000000000000000000000000000000000000000001a45ebf0",
+      "0x000000000000000000000000000000000000000000000000000000001a45ebf0"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xef9a3ce48678d7e42296166865736899c3638b0e",
+     "answers": [
+      "0x000000000000000000000000000000000000000000000000000000001466ee50",
+      "0x000000000000000000000000000000000000000000000000000000001466ee50"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x1e695a689cf29c8fe0af6848a957e3f84b61fe69",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000004a8eea0",
+      "0x0000000000000000000000000000000000000000000000000000000004a8eea0"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xb48cfe40ab635f6875b570d391dff805cf3acc32",
+     "answers": [
+      "0x00000000000000000000000000000000000000000000000000000704ebcd1670",
+      "0x00000000000000000000000000000000000000000000000000000704ebcd1670"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x198e577e6abb7b4fc475e03d0d3332f5363eab6f",
+     "answers": [
+      "0x00000000000000000000000000000000000000000000000000000001863db6f2",
+      "0x00000000000000000000000000000000000000000000000000000001863db6f2"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xe6a8cc634da37d85b5f048bfd65d1e5eff6613b8",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000055a138be210",
+      "0x0000000000000000000000000000000000000000000000000000055a138be210"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xe827abf9f462ac4f147753d86bc5f91e186e4e9c",
+     "answers": [
+      "0x00000000000000000000000000000000000000000000000000000e833496e950",
+      "0x00000000000000000000000000000000000000000000000000000e833496e950"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x9c2541356b947e2605c8551f00141a623a22c003",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000007b148c439f",
+      "0x0000000000000000000000000000000000000000000000000000007b148c439f"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xf76d5dfba4544eb96e8d60d3cf817a34df019e8e",
+     "answers": [
+      "0x000000000000000000000000000000000000000000000000000004d2cc243c10",
+      "0x000000000000000000000000000000000000000000000000000004d2cc243c10"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x713f842954acda74a2a67a405f359ad21b7aecba",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000029265ce0",
+      "0x0000000000000000000000000000000000000000000000000000000029265ce0"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xdbefb887662ca19cd485381f3386fe5f8537b910",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000045e70cd0",
+      "0x0000000000000000000000000000000000000000000000000000000045e70cd0"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x71b39fdc5369db226d00abe703c56f405c1901c9",
+     "answers": [
+      "0x00000000000000000000000000000000000000000000000000000376be782890",
+      "0x00000000000000000000000000000000000000000000000000000376be782890"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xc26a6c6b61199a570a98344105802b731482367d",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000266473fc0",
+      "0x0000000000000000000000000000000000000000000000000000000266473fc0"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x3a08876e4b5695f76a2660566f093490184062d2",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000323ff8450",
+      "0x0000000000000000000000000000000000000000000000000000000323ff8450"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x78605581e6543e41600439b448aa652943a96ba2",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000003b5d04dbf0",
+      "0x0000000000000000000000000000000000000000000000000000003b5d04dbf0"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xe3b11b7a5845727406935e0951ba77901dc4a48b",
+     "answers": [
+      "0x000000000000000000000000000000000000000000000000000004eacfecc8e0",
+      "0x000000000000000000000000000000000000000000000000000004eacfecc8e0"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x939962ff324d6dfd0fe2266d98f35e596c4a2648",
+     "answers": [
+      "0x000000000000000000000000000000000000000000000000000000599fadd920",
+      "0x000000000000000000000000000000000000000000000000000000599fadd920"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x58ff00529ca1df1eb145016fe178a70189851e98",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000c588f8bd0",
+      "0x0000000000000000000000000000000000000000000000000000000c588f8bd0"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xa318d9af160110330d7e3b56cb7da0d9f7d6d67b",
+     "answers": [
+      "0x00000000000000000000000000000000000000000000000000000566c32c8d80",
+      "0x00000000000000000000000000000000000000000000000000000566c32c8d80"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x568430c66f9a256f609ac07190d70c2c2573e065",
+     "answers": [
+      "0x00000000000000000000000000000000000000000000000000000002ee81f970",
+      "0x00000000000000000000000000000000000000000000000000000002ee81f970"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x6a80ad7d51721d6e617df559a4ed030fc9575a1e",
+     "answers": [
+      "0x00000000000000000000000000000000000000000000000000000000a53f2960",
+      "0x00000000000000000000000000000000000000000000000000000000a53f2960"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xa2af0b03aaf167cfc9624c6ef587581b6fcced92",
+     "answers": [
+      "0x00000000000000000000000000000000000000000000000000000018775bfa43",
+      "0x00000000000000000000000000000000000000000000000000000018775bfa43"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x9283c5125f4a0886b9e63e0b0fe7037382215800",
+     "answers": [
+      "0x000000000000000000000000000000000000000000000000000000005032b360",
+      "0x000000000000000000000000000000000000000000000000000000005032b360"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x04fb23ef3cb3eb559d0ba096fbfda90241ff8e66",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000000000000000000000000000"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x0cb4a346edd1b0c1f7b3ee8b1879630a1cc0b78b",
+     "answers": [
+      "0x000000000000000000000000000000000000000000000000000004663cc1c1d5",
+      "0x000000000000000000000000000000000000000000000000000004663cc1c1d5"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x569d7dccbf6923350521ecbc28a555a500c4f0ec",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000000000000000000000000000"
+     ],
+     "agree": true
+    }
+   ],
+   "registryValid": null
+  },
+  {
+   "chain": "ethereum",
+   "block": 26693034,
+   "blockHash": "0xe48b4e9331427b25d4dbcbcf50a79575834c7d5358debc4243cbce88732171c3",
+   "blockTime": 1798028207,
+   "kind": "open",
+   "token": "0x1B19C19393e2d034D8Ff31ff34c81252FcBbee92",
+   "name": "Ondo Short-Term U.S. Government Bond Fund",
+   "symbol": "OUSG",
+   "holderSource": "recent transfer records",
+   "holdersCountExplorer": null,
+   "asked": 8,
+   "nonZeroAnswers": 3,
+   "providersAgree": 8,
+   "rows": [
+    {
+     "address": "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000000000000000000000000000"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xe05ec030ac8e066503c6c5ea0403c74f8a8ab2de",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000000000000000000000000000"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x26407340126a03ec466a4e038c07af7568fc6ec7",
+     "answers": [
+      "0x000000000000000000000000000000000000000000000059e6938c0d7c6d8000",
+      "0x000000000000000000000000000000000000000000000059e6938c0d7c6d8000"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x54752f87a3f8b6c594c9afb110b2c491614de204",
+     "answers": [
+      "0x00000000000000000000000000000000000000000000024e1e380fa3e9de3f39",
+      "0x00000000000000000000000000000000000000000000024e1e380fa3e9de3f39"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0xb24b61ce69f83dadddedd821f5ff596d0149ead3",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000000000000000000000000000"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x8beada7dc107576f22c6a57558689051bc79491f",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000000000000000000000000000"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x5ed4ebaf21f83959f81b7e7545e25d313c84081f",
+     "answers": [
+      "0x000000000000000000000000000000000000000000000bb596e20530940c55f1",
+      "0x000000000000000000000000000000000000000000000bb596e20530940c55f1"
+     ],
+     "agree": true
+    },
+    {
+     "address": "0x102f1195b2f3656b4f2f33d6b3f11e50925ebd5e",
+     "answers": [
+      "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000000000000000000000000000"
+     ],
+     "agree": true
+    }
+   ],
+   "registryValid": null
+  },
+  {
+   "chain": "ethereum",
+   "block": 26693034,
+   "blockHash": "0xe48b4e9331427b25d4dbcbcf50a79575834c7d5358debc4243cbce88732171c3",
+   "blockTime": 1798028207,
+   "kind": "encrypted",
+   "token": "0xae0207c757aa2b4019ad96edd0092ddc63ef0c50",
+   "name": "Confidential USDT",
+   "symbol": "cUSDT",
+   "holderSource": "recent transfer records",
+   "holdersCountExplorer": null,
+   "asked": 30,
+   "nonZeroAnswers": 30,
+   "providersAgree": 30,
+   "rows": [
+    {
+     "address": "0x11c6acfd368ddfab97d15649eb8043c0197fac4c",
+     "answers": [
+      "0x6765f8ab328fd642bddbb89b9f538577f455e42a04ff00000000000000010500",
+      "0x6765f8ab328fd642bddbb89b9f538577f455e42a04ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xf16ac884014331698a0d1fc9e04b488df324b8d0",
+     "answers": [
+      "0x5c2247ffdc6d7031a73d78009faf576e266032494eff00000000000000010500",
+      "0x5c2247ffdc6d7031a73d78009faf576e266032494eff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xbebee65445dad2f31628add14535fd0b3fc915b4",
+     "answers": [
+      "0xb9b571281b1b1f156aedf38b8c11f3a9842dc9ffd1ff00000000000000010500",
+      "0xb9b571281b1b1f156aedf38b8c11f3a9842dc9ffd1ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x7320830992a924e6d2f3d3e9a74fbd103e9a20ae",
+     "answers": [
+      "0xa2ce304bfabdf5c7bd31c039f70d8c3c7cd702247aff00000000000000010500",
+      "0xa2ce304bfabdf5c7bd31c039f70d8c3c7cd702247aff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xfb21951f291e742f24ab4f5c0c11e7bc8864142a",
+     "answers": [
+      "0x501c40ac1fdfba046aef71d8f5215521e3c6298bffff00000000000000010500",
+      "0x501c40ac1fdfba046aef71d8f5215521e3c6298bffff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xc57b8b998fbad432de50e6e121aebf1349d4cae6",
+     "answers": [
+      "0x84c9f5fa0ec45bb95698855dbc8adbe996a37146aeff00000000000000010500",
+      "0x84c9f5fa0ec45bb95698855dbc8adbe996a37146aeff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x506ad48e9474f242aac912b3fdfd74572d392acb",
+     "answers": [
+      "0xf3ab4b692666bf1ffe3b4a1ecf8ac9289679488858ff00000000000000010500",
+      "0xf3ab4b692666bf1ffe3b4a1ecf8ac9289679488858ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x7cb233c3a18847fd8d99834bc9c2e469922cd16b",
+     "answers": [
+      "0xa1e2e436aa5024d6dbeb6d8ca3613372e0c164675cff00000000000000010500",
+      "0xa1e2e436aa5024d6dbeb6d8ca3613372e0c164675cff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x628ad25d33fb628e0dda68deccb8b97668565bf4",
+     "answers": [
+      "0x32ae02ffb948cd0c16b29210e80ce502132d351942ff00000000000000010500",
+      "0x32ae02ffb948cd0c16b29210e80ce502132d351942ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xfac0a86657f3fc5cf9c64c531acf83c3b0d861c2",
+     "answers": [
+      "0xad050a49ddc25890ce63704f4ce2afa919d0e0fc10ff00000000000000010500",
+      "0xad050a49ddc25890ce63704f4ce2afa919d0e0fc10ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xe1bc291cf6fd71173db73d58f1b25fc371b9aa6d",
+     "answers": [
+      "0xb2c1bf1bd9e2d7c12301929017cee687d434e80452ff00000000000000010500",
+      "0xb2c1bf1bd9e2d7c12301929017cee687d434e80452ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x737f4558c0cc7c29b56dd13c34b68e967c91e399",
+     "answers": [
+      "0xaf93a08df25b811eb129b36fa03feaf0dd78986e81ff00000000000000010500",
+      "0xaf93a08df25b811eb129b36fa03feaf0dd78986e81ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xe9312419edc29e7784ac2f5aa2fd2ac0f38ff2af",
+     "answers": [
+      "0xe9d94ff3812dc4b382986b5d5d4c1322c54aa25e75ff00000000000000010500",
+      "0xe9d94ff3812dc4b382986b5d5d4c1322c54aa25e75ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x6c721fc8a6f92285ca14423d1c9ce2f583f9002c",
+     "answers": [
+      "0x26bdfdb789ddb3f484ce50d825470cf3b70de8668cff00000000000000010500",
+      "0x26bdfdb789ddb3f484ce50d825470cf3b70de8668cff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xc163a1e2bfaf9c474d13cf7bd60f8aae0ddf417c",
+     "answers": [
+      "0x664bd3507e0f7be44abf3fdd4a12beb0e8cee143bfff00000000000000010500",
+      "0x664bd3507e0f7be44abf3fdd4a12beb0e8cee143bfff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x928806254459a6b917c30202dbea2fcfacac15f5",
+     "answers": [
+      "0xc68542c890285dffbaf1cd6f5ad796a7cab9e81619ff00000000000000010500",
+      "0xc68542c890285dffbaf1cd6f5ad796a7cab9e81619ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xda550bd0a5f1def540e6cc3a608d5b62cefd39b6",
+     "answers": [
+      "0x82c3eb29685a45a02ed3f2714b3c9c7262252672d5ff00000000000000010500",
+      "0x82c3eb29685a45a02ed3f2714b3c9c7262252672d5ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x1b9d345a516e4852760d77bba1900f0e2b3bba75",
+     "answers": [
+      "0x6c6a29b86c94cca3b032d16aeca95c42ea35f5d888ff00000000000000010500",
+      "0x6c6a29b86c94cca3b032d16aeca95c42ea35f5d888ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x787056eefa8bcbae94676c0fee57188d75ca7045",
+     "answers": [
+      "0x64cade4ce399fb348b87bf349c071dca9dd0c421b2ff00000000000000010500",
+      "0x64cade4ce399fb348b87bf349c071dca9dd0c421b2ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x7e9153599e27dc705e449daf0e316539acec728e",
+     "answers": [
+      "0xe8492d21f5489236bf96ad674f650c7c5781c281f5ff00000000000000010500",
+      "0xe8492d21f5489236bf96ad674f650c7c5781c281f5ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xd87298dde09403c68ff5c1ffa2ae02704cf930fe",
+     "answers": [
+      "0x25dbe7d1b977e7d7d2a7fa2e32c3d126d5ab3f587bff00000000000000010500",
+      "0x25dbe7d1b977e7d7d2a7fa2e32c3d126d5ab3f587bff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x19cf0dbf3a68bdc82f553fee607c349d7e2e3c1a",
+     "answers": [
+      "0xe9433c466de4afd90969450588785993702fe12407ff00000000000000010500",
+      "0xe9433c466de4afd90969450588785993702fe12407ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xbb2af6cfbdb99899f0ac06d355565a24d7d424b3",
+     "answers": [
+      "0xf5b061d1768f049bbb9b2be58285a3bb1186af1a4dff00000000000000010500",
+      "0xf5b061d1768f049bbb9b2be58285a3bb1186af1a4dff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x7fa96d580ef0c21d7abe4cec254bd8e3299bc417",
+     "answers": [
+      "0x103fc48f71272cd9ce5778c8199613849f2c677b35ff00000000000000010500",
+      "0x103fc48f71272cd9ce5778c8199613849f2c677b35ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x5c1f42ca9feeb7862db539aaa8a36e25faa93712",
+     "answers": [
+      "0xa961a681861d88e6ed08cfc2991ab8c06959711266ff00000000000000010500",
+      "0xa961a681861d88e6ed08cfc2991ab8c06959711266ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xa3dff8605a0caac548c1e28c89dde70c60643d4d",
+     "answers": [
+      "0x81732da820b7b1f2411d8258448e42a769e501233eff00000000000000010500",
+      "0x81732da820b7b1f2411d8258448e42a769e501233eff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x1184114a916609e2a6fc3d6b3c6a08350b941877",
+     "answers": [
+      "0x2f6804f308c24bd0a50370ae119f9515b1722fa8fdff00000000000000010500",
+      "0x2f6804f308c24bd0a50370ae119f9515b1722fa8fdff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x773c7936d7c2071e00833ce4bb95156b3fea7ae4",
+     "answers": [
+      "0x6580fb9e23d1e21cbf7a8221da32b21ee7f477b11eff00000000000000010500",
+      "0x6580fb9e23d1e21cbf7a8221da32b21ee7f477b11eff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xaa43343a9507e45030460437b0dbf4ab68898e26",
+     "answers": [
+      "0xe510b3b172795708cafc82dec7c0a7c2d4dfe7b203ff00000000000000010500",
+      "0xe510b3b172795708cafc82dec7c0a7c2d4dfe7b203ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x8923f43645303fe093f1f155104b7a51a269663b",
+     "answers": [
+      "0x52bb08d25044d8dff753b8cdcb5367129c893e9b7cff00000000000000010500",
+      "0x52bb08d25044d8dff753b8cdcb5367129c893e9b7cff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    }
+   ],
+   "registryValid": 1
+  },
+  {
+   "chain": "ethereum",
+   "block": 26693034,
+   "blockHash": "0xe48b4e9331427b25d4dbcbcf50a79575834c7d5358debc4243cbce88732171c3",
+   "blockTime": 1798028207,
+   "kind": "encrypted",
+   "token": "0xe978f22157048e5db8e5d07971376e86671672b2",
+   "name": "Confidential USDC",
+   "symbol": "cUSDC",
+   "holderSource": "recent transfer records",
+   "holdersCountExplorer": null,
+   "asked": 40,
+   "nonZeroAnswers": 40,
+   "providersAgree": 40,
+   "rows": [
+    {
+     "address": "0xb744a01980b2f1ee61ed742df42b21b3aafe1a31",
+     "answers": [
+      "0x41748a44d7f2cb2e597b5ef70f04e9aa8abdadeeb0ff00000000000000010500",
+      "0x41748a44d7f2cb2e597b5ef70f04e9aa8abdadeeb0ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x158963624f0d2a2642a0030f0a3209c12bea2cc8",
+     "answers": [
+      "0x457ff3522578847bc67f46a1d55edac0d42c8d18bcff00000000000000010500",
+      "0x457ff3522578847bc67f46a1d55edac0d42c8d18bcff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x480218d6dcaf949ebe2c1c00298f1f4ff825dd17",
+     "answers": [
+      "0x998dbda72a8471e6c8f03d2ee8aed82e269b514c31ff00000000000000010500",
+      "0x998dbda72a8471e6c8f03d2ee8aed82e269b514c31ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x10c847e25261908fe20a1e0864ce2c464fdf5a25",
+     "answers": [
+      "0x32164bf1ae87bead93764ebae70c91a2e759413d6fff00000000000000010500",
+      "0x32164bf1ae87bead93764ebae70c91a2e759413d6fff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xe498783a298b4f24b6fc5779f0baf3e89d83c941",
+     "answers": [
+      "0xe2bef2f9f111299374916ee7942bfe141a83ea983cff00000000000000010500",
+      "0xe2bef2f9f111299374916ee7942bfe141a83ea983cff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xbf398797308fed96f1d86452ab42c8c1a6130e54",
+     "answers": [
+      "0xdcdc0f7322afea1d4b950d1a51dfecfb863e9e2149ff00000000000000010500",
+      "0xdcdc0f7322afea1d4b950d1a51dfecfb863e9e2149ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x51df01a58b0b383e15b8614ceb05327b51f38ae2",
+     "answers": [
+      "0x223ec09f24fe3b22078947a171b364c2edf3f75360ff00000000000000010500",
+      "0x223ec09f24fe3b22078947a171b364c2edf3f75360ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xd87298dde09403c68ff5c1ffa2ae02704cf930fe",
+     "answers": [
+      "0x69e22c6284da3ecb6c96c10f1c105ace8d3e6d3961ff00000000000000010500",
+      "0x69e22c6284da3ecb6c96c10f1c105ace8d3e6d3961ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x50aa82eb66dcdc8f21455f4e62622d19cc70404f",
+     "answers": [
+      "0x47ac5931b4df3c62ffcb13328f2e565ef886a0a7f5ff00000000000000010500",
+      "0x47ac5931b4df3c62ffcb13328f2e565ef886a0a7f5ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xba2739cac3d4dd09958b85842bd0ec0e308ca108",
+     "answers": [
+      "0x0453abd762322e68ca6f5de23ae83370ef615fc86bff00000000000000010500",
+      "0x0453abd762322e68ca6f5de23ae83370ef615fc86bff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xbfa847095c811e5274cd5c61fa6fb62ec1b3a57e",
+     "answers": [
+      "0xabef5d228b3e53a172f5b68ae92546dd96ba3b0449ff00000000000000010500",
+      "0xabef5d228b3e53a172f5b68ae92546dd96ba3b0449ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xa476117cdb57d168e765554528a392eaa809e458",
+     "answers": [
+      "0x556c8d774b032b1426c1a83fa881835eee063c8e2eff00000000000000010500",
+      "0x556c8d774b032b1426c1a83fa881835eee063c8e2eff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xe3a035a7f6eb564aaebc36f65e5e0a6a1842c5cc",
+     "answers": [
+      "0x9a7628a8de7a7f21ebc8e2425d68f972a93cf9fe1bff00000000000000010500",
+      "0x9a7628a8de7a7f21ebc8e2425d68f972a93cf9fe1bff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x1e43c53efc6f54790c3da630d24df51603c0f785",
+     "answers": [
+      "0xd0a1df68a38ec75fba892faa9ea2f1333778757c54ff00000000000000010500",
+      "0xd0a1df68a38ec75fba892faa9ea2f1333778757c54ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x6533b5fcb6c16e0753bfd50a0114df72499944a4",
+     "answers": [
+      "0x069a89fa67ced629cd5da8eaa415e80e077c534d97ff00000000000000010500",
+      "0x069a89fa67ced629cd5da8eaa415e80e077c534d97ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xc6c2682bb5424b0e717d59d13cad6a24ed183595",
+     "answers": [
+      "0x565047e16c0837027f570fda0969fe466dbb5e06aeff00000000000000010500",
+      "0x565047e16c0837027f570fda0969fe466dbb5e06aeff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x694d1e6df75757fd82612a4ad8222cefdef335aa",
+     "answers": [
+      "0x61ad4ec4778449c34f4687a87e97417e3b710bb374ff00000000000000010500",
+      "0x61ad4ec4778449c34f4687a87e97417e3b710bb374ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xd480bb579f61edf044d0e86e33cb72310c816d6a",
+     "answers": [
+      "0x11b5170e3e64579dab9438ab8230aefc219d232eb6ff00000000000000010500",
+      "0x11b5170e3e64579dab9438ab8230aefc219d232eb6ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x87356ade88315aed3ac61b42cacc3a263730b1bd",
+     "answers": [
+      "0x0d92f07e2956cd2c8c295f06eedfecf11dd468f936ff00000000000000010500",
+      "0x0d92f07e2956cd2c8c295f06eedfecf11dd468f936ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xd26f1546e7afd5881f132967637957416802865a",
+     "answers": [
+      "0x9ccf5ed02260ff3cc8407fa32fffb826fc7cbb48a0ff00000000000000010500",
+      "0x9ccf5ed02260ff3cc8407fa32fffb826fc7cbb48a0ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x1b731ec615165094ec4d695b0a1c8ee31366cf84",
+     "answers": [
+      "0xdd3a2ee41834ccba432831f9f3bcc32f7bc4d6b977ff00000000000000010500",
+      "0xdd3a2ee41834ccba432831f9f3bcc32f7bc4d6b977ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xa07c00a3b955b805b3ea76b086f95a3e793715d5",
+     "answers": [
+      "0x953c96cc0a8f8a5de17a275f5b2bf7a6101a0b4df1ff00000000000000010500",
+      "0x953c96cc0a8f8a5de17a275f5b2bf7a6101a0b4df1ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x321c9aab1390100f6e7fe1735a928ec0f16252f0",
+     "answers": [
+      "0xf6d6b8797a5164ccfbe3a2ffe609c8ea2d4280dc06ff00000000000000010500",
+      "0xf6d6b8797a5164ccfbe3a2ffe609c8ea2d4280dc06ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x2deafb36f3b118d434cde4708e8350eae918724d",
+     "answers": [
+      "0xb3b7a6dc94d049cbf315e0d1a5f036b5bbd3f19a99ff00000000000000010500",
+      "0xb3b7a6dc94d049cbf315e0d1a5f036b5bbd3f19a99ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x5e17f16e4809cff7b9ef5f675e5310f9231d8eeb",
+     "answers": [
+      "0xf89a808c28a2885f9f1f5887385ab8836d570c42d6ff00000000000000010500",
+      "0xf89a808c28a2885f9f1f5887385ab8836d570c42d6ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x8a597d2c6e3493d116e679b35e78a075e8c67d6f",
+     "answers": [
+      "0x4e203f9578750899aa729f6b11b8eaba925cf94899ff00000000000000010500",
+      "0x4e203f9578750899aa729f6b11b8eaba925cf94899ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x084fd3a517d6dae1f8e3e5481b65107fd7e5eec1",
+     "answers": [
+      "0xbf5bb8451f40416913b65fae5c8ac6e38e3c2d03e0ff00000000000000010500",
+      "0xbf5bb8451f40416913b65fae5c8ac6e38e3c2d03e0ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x2eb076e4e5b50e567bc10cbfeb7a319268437b14",
+     "answers": [
+      "0x3be57b597a755de2fcf2b8ccb004dba4be0f6f6178ff00000000000000010500",
+      "0x3be57b597a755de2fcf2b8ccb004dba4be0f6f6178ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x47d502b773902b17fd16a2b628890ccfbcda3d6a",
+     "answers": [
+      "0x0d659e449a21312fa7a0d86cce541a83ceb2c327cfff00000000000000010500",
+      "0x0d659e449a21312fa7a0d86cce541a83ceb2c327cfff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x11c6acfd368ddfab97d15649eb8043c0197fac4c",
+     "answers": [
+      "0xd40f07796fa3165c09cc9301ef7a58886fdc3e02b1ff00000000000000010500",
+      "0xd40f07796fa3165c09cc9301ef7a58886fdc3e02b1ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xf1bccea63d11ab8987ca3d4ae0c2127834eae61f",
+     "answers": [
+      "0xe6daaa0f39bceecc18b89b7f13d78e7506980a7af4ff00000000000000010500",
+      "0xe6daaa0f39bceecc18b89b7f13d78e7506980a7af4ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x24ede95bebffbea9c44240a01ce0552e9388f990",
+     "answers": [
+      "0x184575b2d0dd4d535e7fb93d4627b00cdd7397aa35ff00000000000000010500",
+      "0x184575b2d0dd4d535e7fb93d4627b00cdd7397aa35ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xc58a56f7b1ef069fc55af3098d5a3f76f7d3c9e0",
+     "answers": [
+      "0x644fe9bb5b34c4c256cda6624a81ec8545b5e41c33ff00000000000000010500",
+      "0x644fe9bb5b34c4c256cda6624a81ec8545b5e41c33ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x73ad2ae58f0086adcb7bbcdaa56ee19fa9fe30cd",
+     "answers": [
+      "0x7735cdb0db043a09b2c1e0df78b78d7d65a5573101ff00000000000000010500",
+      "0x7735cdb0db043a09b2c1e0df78b78d7d65a5573101ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x172693ab533e0e348e23c53356b6805750261203",
+     "answers": [
+      "0xf7900346d22ae736e3f53de18dd727c1d1956a5a83ff00000000000000010500",
+      "0xf7900346d22ae736e3f53de18dd727c1d1956a5a83ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x5e28c73725a4e96925b22393f69791a3017889b9",
+     "answers": [
+      "0x6640e9bbdd4176f6aae9f9b0515c7f4d2194d84819ff00000000000000010500",
+      "0x6640e9bbdd4176f6aae9f9b0515c7f4d2194d84819ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0xd4aa1bc5df7c5384bd5ad9785488aaddae225821",
+     "answers": [
+      "0xe5f14b9c4c3715a84571065fad66d8c5e921d569a6ff00000000000000010500",
+      "0xe5f14b9c4c3715a84571065fad66d8c5e921d569a6ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x41946907b54e3bf13e534e6d53af29bf2cb60f9b",
+     "answers": [
+      "0xd0f1cab0c55ccab797b65f7052ce4c749cbb9f9aa4ff00000000000000010500",
+      "0xd0f1cab0c55ccab797b65f7052ce4c749cbb9f9aa4ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x1b9d345a516e4852760d77bba1900f0e2b3bba75",
+     "answers": [
+      "0x68011aec57081fcd3d090e4c8952f69e177b5ec425ff00000000000000010500",
+      "0x68011aec57081fcd3d090e4c8952f69e177b5ec425ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    },
+    {
+     "address": "0x3328b131c701b5a5cf0b72d58f831a256c9099cf",
+     "answers": [
+      "0x7cb90ac6ef2acaf190c55bac789e1fe719f2ae5fa2ff00000000000000010500",
+      "0x7cb90ac6ef2acaf190c55bac789e1fe719f2ae5fa2ff00000000000000010500"
+     ],
+     "agree": true,
+     "balanceOf": {
+      "error": {
+       "code": 3,
+       "message": "execution reverted",
+       "data": "0x"
+      }
+     }
+    }
+   ],
+   "registryValid": 1
+  },
+  {
+   "chain": "base",
+   "block": 74192436,
+   "blockHash": "0x5fe6f077073a2091ac63612e82a9cfd83e98eeaf3472b7be92a466df91be5ed4",
+   "blockTime": 1798028862,
+   "kind": "open",
+   "token": "0x7e0aedc93d9f898be835a44bfca3842e52416b82",
+   "name": "JPMD",
+   "symbol": "JPMD",
+   "holderSource": "recent transfer records",
+   "holdersCountExplorer": null,
+   "asked": 0,
+   "nonZeroAnswers": 0,
+   "providersAgree": 0,
+   "rows": [],
+   "registryValid": null
+  }
+ ]
+}

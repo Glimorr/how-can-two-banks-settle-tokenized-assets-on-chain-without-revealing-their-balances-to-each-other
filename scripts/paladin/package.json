@@ -1,0 +1,1 @@
+{ "name": "two-bank-settlement-paladin", "version": "1.0.0", "private": true, "scripts": { "test": "node run.js" }, "dependencies": { "@lfdecentralizedtrust/paladin-sdk": "1.0.0" } }

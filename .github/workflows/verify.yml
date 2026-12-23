@@ -1,0 +1,82 @@
+name: Verify the research
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  saved-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every number against the saved records
+        run: python3 verify.py
+      - name: Check that changed records are noticed
+        run: python3 tamper_test.py
+  fresh-local-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run the six versions of the trade and the five failures on a new chain
+        working-directory: scripts/local
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          OUT=$RUNNER_TEMP/fresh.json OUT_FAILURES=$RUNNER_TEMP/failures.json npx hardhat test
+          python3 - <<'PY'
+          import json, os
+          new = json.load(open(os.environ['RUNNER_TEMP'] + '/fresh.json'))['rows']
+          old = json.load(open('../../evidence/local/run-1.json'))['rows']
+          key = lambda rows: [(r['design'], r['step'], r['who'], r['outcome']) for r in rows]
+          assert key(new) == key(old), 'a result changed'
+          print(len(new), 'results, all the same as the published run')
+          new = json.load(open(os.environ['RUNNER_TEMP'] + '/failures.json'))['rows']
+          assert new == json.load(open('../../evidence/failures/run-1.json'))['rows'], 'a failure result changed'
+          print(len(new), 'failure results, all the same as the published run')
+          PY
+  live-networks:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ask Ethereum and the Rayls testnet again
+        run: python3 live.py
+  fresh-canton-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Start three new Canton nodes and settle the trade both ways
+        run: |
+          scripts/canton/run.sh "$RUNNER_TEMP/canton.json"
+          python3 - <<'PY'
+          import json, os
+          key = lambda f: [(r['case'], r['stage'], r['bankAHolds'], r['bankBReads']) for r in json.load(open(f))['results']]
+          new = key(os.environ['RUNNER_TEMP'] + '/canton.json')
+          assert new == key('evidence/canton/run-1.json'), 'a result changed'
+          for r in new: print(r)
+          PY
+  fresh-two-chain-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start two new chains and settle the trade between them
+        run: |
+          scripts/connect/run.sh "$RUNNER_TEMP/two-chains.json"
+          python3 - <<'PY'
+          import json, os
+          key = lambda f: (lambda d: (d['trade1']['after'], d['trade1']['search']['bankBChain'], d['trade2']['bankBGets'], d['trade3']['unfunded']['bankBGets'], d['trade4']))(json.load(open(f)))
+          new = key(os.environ['RUNNER_TEMP'] + '/two-chains.json')
+          assert new == key('evidence/two-chains/run-1.json'), 'a result changed'
+          print(new)
+          PY

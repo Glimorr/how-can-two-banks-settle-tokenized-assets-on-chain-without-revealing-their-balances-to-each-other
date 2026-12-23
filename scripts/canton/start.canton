@@ -1,0 +1,8 @@
+// Three separate nodes joined to one synchronizer. Each bank reads only through its own node.
+nodes.local.start()
+bootstrap.synchronizer_local()
+val all = Seq(issuer, bankA, bankB)
+all.foreach(_.synchronizers.connect_local(sequencer1, alias = "da"))
+all.foreach(p => utils.retry_until_true(p.synchronizers.active("da")))
+all.foreach(_.dars.upload(sys.env("DAR")))
+java.nio.file.Files.write(java.nio.file.Paths.get(sys.env("READY")), "ready".getBytes)

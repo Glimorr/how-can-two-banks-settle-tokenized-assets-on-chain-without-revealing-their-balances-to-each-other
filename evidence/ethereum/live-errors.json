@@ -1,0 +1,732 @@
+{
+ "utc": "2026-12-23T13:42:36Z",
+ "block": 26693398,
+ "blockHash": "0xa5b3734b62da571bf53385fad698b9325c86dabd03688aa541845537bc79e580",
+ "blockTime": 1798032623,
+ "rows": [
+  {
+   "expected": "BUIDL",
+   "symbol": "BUIDL",
+   "token": "0x7712c34205737192402172409a8F7ccef8aA2AEc",
+   "holdersFound": 34,
+   "holder": "0x77021d475e36b3ab1921a0e3a8380f069d3263de",
+   "recipient": "0xc7125da07a7110049ecc68f43bf10de4d45ca84e",
+   "balance": "659590000",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: Not enough tokens",
+      "data": "0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000114e6f7420656e6f75676820746f6b656e73000000000000000000000000000000"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: Not enough tokens",
+      "data": "0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000114e6f7420656e6f75676820746f6b656e73000000000000000000000000000000"
+     }
+    }
+   ],
+   "result": "text: Not enough tokens",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "text: Not enough tokens",
+    "text: Not enough tokens"
+   ]
+  },
+  {
+   "expected": "OUSG",
+   "symbol": "OUSG",
+   "token": "0x1B19C19393e2d034D8Ff31ff34c81252FcBbee92",
+   "holdersFound": 13,
+   "holder": "0x26407340126a03ec466a4e038c07af7568fc6ec7",
+   "recipient": "0x93358db73b6cd4b98d89c8f5f230e81a95c2643a",
+   "balance": "1658375000000000000000",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    }
+   ],
+   "result": "text: ERC20: transfer amount exceeds balance",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "text: ERC20: transfer amount exceeds balance",
+    "text: ERC20: transfer amount exceeds balance"
+   ]
+  },
+  {
+   "expected": "USDY",
+   "symbol": "USDY",
+   "token": "0x96F6eF951840721AdBF46Ac996b59E0235CB985C",
+   "holdersFound": 19,
+   "holder": "0x342ae0b0477a7ee0799d88a375b89b3db7f0a60b",
+   "recipient": "0xa42613c243b67bf6194ac327795b926b4b491f15",
+   "balance": "1273963595625460704137399",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    }
+   ],
+   "result": "text: ERC20: transfer amount exceeds balance",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "text: ERC20: transfer amount exceeds balance",
+    "text: ERC20: transfer amount exceeds balance"
+   ]
+  },
+  {
+   "expected": "USTB",
+   "symbol": "USTB",
+   "token": "0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e",
+   "holdersFound": 13,
+   "holder": "0x6435f5ec3c6184816b974811eaab539940dd09ce",
+   "recipient": "0x5fbaa3a3b489199338fbd85f7e3d444dc0504f33",
+   "balance": "536465239660",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    }
+   ],
+   "result": "text: ERC20: transfer amount exceeds balance",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "text: ERC20: transfer amount exceeds balance",
+    "text: ERC20: transfer amount exceeds balance"
+   ]
+  },
+  {
+   "expected": "USYC",
+   "symbol": "USYC",
+   "token": "0x136471a34f6ef19fE571EFFC1CA711fdb8E49f2b",
+   "holdersFound": 12,
+   "holder": "0xed96e247655361031aee6514cd1b89c7141b59d5",
+   "recipient": "0x19ff1184fa488acfbcd26eb978e13854bfdbac68",
+   "balance": "506130483852",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: arithmetic underflow or overflow",
+      "data": "0x4e487b710000000000000000000000000000000000000000000000000000000000000011"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: arithmetic underflow or overflow",
+      "data": "0x4e487b710000000000000000000000000000000000000000000000000000000000000011"
+     }
+    }
+   ],
+   "result": "other error, no balance 0x4e487b7100000000000000000000000000000000000000000000000000",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "other error, no balance 0x4e487b7100000000000000000000000000000000000000000000000000",
+    "other error, no balance 0x4e487b7100000000000000000000000000000000000000000000000000"
+   ]
+  },
+  {
+   "expected": "JTRSY",
+   "symbol": "JTRSY",
+   "token": "0x8c213ee79581Ff4984583C6a801e5263418C4b86",
+   "holdersFound": 12,
+   "holder": "0xe775277d6fbf07a2ecc6842c3ada32be17d49d9f",
+   "recipient": "0xb49aae166779156d68dbb563cf2bf1719d4e66b0",
+   "balance": "455593058614",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20/insufficient-balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000001a45524332302f696e73756666696369656e742d62616c616e6365000000000000"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20/insufficient-balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000001a45524332302f696e73756666696369656e742d62616c616e6365000000000000"
+     }
+    }
+   ],
+   "result": "text: ERC20/insufficient-balance",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "text: ERC20/insufficient-balance",
+    "text: ERC20/insufficient-balance"
+   ]
+  },
+  {
+   "expected": "JAAA",
+   "symbol": "JAAA",
+   "token": "0x5a0F93D040De44e78F251b03c43be9CF317Dcf64",
+   "holdersFound": 14,
+   "holder": "0x798712d8fea603e007a43f4705af98dc6b76258a",
+   "recipient": "0x65251e0918cbecf3663af33c4d0508661ebd80a9",
+   "balance": "17264849083681",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20/insufficient-balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000001a45524332302f696e73756666696369656e742d62616c616e6365000000000000"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20/insufficient-balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000001a45524332302f696e73756666696369656e742d62616c616e6365000000000000"
+     }
+    }
+   ],
+   "result": "text: ERC20/insufficient-balance",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "text: ERC20/insufficient-balance",
+    "text: ERC20/insufficient-balance"
+   ]
+  },
+  {
+   "expected": "ACRED",
+   "symbol": "ACRED",
+   "token": "0x17418038ecF73BA4026c4f428547BF099706F27B",
+   "holdersFound": 3,
+   "holder": "0xcc7de9099a8f4371f381f8f59561f79a69a72476",
+   "recipient": "0x1fe7af658f0d49e969d25aaf85c96a18b1383d0c",
+   "balance": "137273733",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: Not enough tokens",
+      "data": "0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000114e6f7420656e6f75676820746f6b656e73000000000000000000000000000000"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: Not enough tokens",
+      "data": "0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000114e6f7420656e6f75676820746f6b656e73000000000000000000000000000000"
+     }
+    }
+   ],
+   "result": "text: Not enough tokens",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "text: Not enough tokens",
+    "text: Not enough tokens"
+   ]
+  },
+  {
+   "expected": "BENJI",
+   "symbol": "BENJI",
+   "token": "0x3DDc84940Ab509C11B20B76B466933f40b750dc9",
+   "holdersFound": 3,
+   "holder": "0xf7fedfbdc9400fb7de3363a555a5d45ed74fe8bc",
+   "recipient": "0x6618c4d9ebaec82a46f0c8e2d9ece8a22da0e212",
+   "balance": "16154780653987272937503338",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    }
+   ],
+   "result": "text: ERC20: transfer amount exceeds balance",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "text: ERC20: transfer amount exceeds balance",
+    "text: ERC20: transfer amount exceeds balance"
+   ]
+  },
+  {
+   "expected": "WTGXX",
+   "symbol": "WTGXX",
+   "token": "0x1fecf3d9d4fee7f2c02917a66028a48c6706c179",
+   "holdersFound": 12,
+   "holder": "0x14009f8f0bd4870ee179d9acd4be5877cf8df3cb",
+   "recipient": "0x98eefedc2cd0197a0cc3d8ccf6bf49550c7ad6a3",
+   "balance": "4634443008469813441573478",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted",
+      "data": "0x356680b7"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted",
+      "data": "0x356680b7"
+     }
+    }
+   ],
+   "result": "other error, no balance 0x356680b7",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "other error, no balance 0x356680b7",
+    "other error, no balance 0x356680b7"
+   ]
+  },
+  {
+   "expected": "USDC",
+   "symbol": "USDC",
+   "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   "holdersFound": 40,
+   "holder": "0x000000000004444c5dc75cb358380d2e3de08a90",
+   "recipient": "0xe41698520e4817b55c1841859a36847d50f0c82f",
+   "balance": "29271999716233",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    }
+   ],
+   "result": "text: ERC20: transfer amount exceeds balance",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "text: ERC20: transfer amount exceeds balance",
+    "text: ERC20: transfer amount exceeds balance"
+   ]
+  },
+  {
+   "expected": "USDT",
+   "symbol": "USDT",
+   "token": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+   "holdersFound": 40,
+   "holder": "0x000000000004444c5dc75cb358380d2e3de08a90",
+   "recipient": "0xe41698520e4817b55c1841859a36847d50f0c82f",
+   "balance": "50497854690833",
+   "raw": [
+    {
+     "error": {
+      "code": -32003,
+      "message": "EVM error: InvalidFEOpcode"
+     }
+    },
+    {
+     "error": {
+      "code": -32003,
+      "message": "EVM error: InvalidFEOpcode"
+     }
+    }
+   ],
+   "result": "other error, no balance EVM error: InvalidFEOpcode",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "other error, no balance EVM error: InvalidFEOpcode",
+    "other error, no balance EVM error: InvalidFEOpcode"
+   ]
+  },
+  {
+   "expected": "PYUSD",
+   "symbol": "PYUSD",
+   "token": "0x6c3ea9036406852006290770BEdFcAbA0e23A0e8",
+   "holdersFound": 40,
+   "holder": "0x61fc3a8ccbd411fdb7732699109efd8564eb9a01",
+   "recipient": "0x276b1359957458bb46d14d5728ce58780c4eda5e",
+   "balance": "71130000",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted",
+      "data": "0x356680b7"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted",
+      "data": "0x356680b7"
+     }
+    }
+   ],
+   "result": "other error, no balance 0x356680b7",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "other error, no balance 0x356680b7",
+    "other error, no balance 0x356680b7"
+   ]
+  },
+  {
+   "expected": "RLUSD",
+   "symbol": "RLUSD",
+   "token": "0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD",
+   "holdersFound": 40,
+   "holder": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+   "recipient": "0x79b69fa72b8e185838456b2ec60d41c6ab72dd9e",
+   "balance": "39636356653409611904",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted",
+      "data": "0xe450d38c0000000000000000000000009008d19f58aabd9ed0d60971565aa8510560ab410000000000000000000000000000000000000000000000022610a05fb52bb0800000000000000000000000000000000000000000000000022610a05fb52bb081"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted",
+      "data": "0xe450d38c0000000000000000000000009008d19f58aabd9ed0d60971565aa8510560ab410000000000000000000000000000000000000000000000022610a05fb52bb0800000000000000000000000000000000000000000000000022610a05fb52bb081"
+     }
+    }
+   ],
+   "result": "ERC20InsufficientBalance with the balance inside",
+   "balanceInError": true,
+   "exact": true,
+   "providersAgree": true,
+   "results": [
+    "ERC20InsufficientBalance with the balance inside",
+    "ERC20InsufficientBalance with the balance inside"
+   ]
+  },
+  {
+   "expected": "USDG",
+   "symbol": "USDG",
+   "token": "0xe343167631d89B6Ffc58B88d6b7fB0228795491D",
+   "holdersFound": 40,
+   "holder": "0x2b604459687aa54bf45cc3cb84313609092ff86c",
+   "recipient": "0x1bc8c6c06a43e3fbb2ebc613e0ebc0ecb95b5937",
+   "balance": "1368206735222",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted",
+      "data": "0x356680b7"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted",
+      "data": "0x356680b7"
+     }
+    }
+   ],
+   "result": "other error, no balance 0x356680b7",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "other error, no balance 0x356680b7",
+    "other error, no balance 0x356680b7"
+   ]
+  },
+  {
+   "expected": "EURC",
+   "symbol": "EURC",
+   "token": "0x1aBaEA1f7C830bD89Acc67eC4af516284b1bC33c",
+   "holdersFound": 40,
+   "holder": "0xbdd6d43ea5259d4e61d516e8e19dc588f9c795a6",
+   "recipient": "0x5478123ce504dd6d06a417a19360d656a499e6f7",
+   "balance": "80000000",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    }
+   ],
+   "result": "text: ERC20: transfer amount exceeds balance",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "text: ERC20: transfer amount exceeds balance",
+    "text: ERC20: transfer amount exceeds balance"
+   ]
+  },
+  {
+   "expected": "EURCV",
+   "symbol": "EURCV",
+   "token": "0x5F7827FDeb7c20b443265Fc2F40845B715385Ff2",
+   "holdersFound": 36,
+   "holder": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+   "recipient": "0x5e3aca36fe2361e1866752ad74cb429f64cdcf1a",
+   "balance": "4361725255236997718078848",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    }
+   ],
+   "result": "text: ERC20: transfer amount exceeds balance",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "text: ERC20: transfer amount exceeds balance",
+    "text: ERC20: transfer amount exceeds balance"
+   ]
+  },
+  {
+   "expected": "USDtb",
+   "symbol": "USDtb",
+   "token": "0xC139190F447e929f090Edeb554D95AbB8b18aC1C",
+   "holdersFound": 15,
+   "holder": "0x000000000004444c5dc75cb358380d2e3de08a90",
+   "recipient": "0x2f00007aa800286e002f7600a500cd924d00d359",
+   "balance": "2311772693329455920126",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    }
+   ],
+   "result": "text: ERC20: transfer amount exceeds balance",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "text: ERC20: transfer amount exceeds balance",
+    "text: ERC20: transfer amount exceeds balance"
+   ]
+  },
+  {
+   "expected": "USDe",
+   "symbol": "USDe",
+   "token": "0x4c9EDD5852cd905f086C759E8383e09bff1E68B3",
+   "holdersFound": 40,
+   "holder": "0xf76aec346d25d6e4279251634cecc4a11c79caaa",
+   "recipient": "0x7f7d39cd542e8d30ef335fd70c053cdcca4c966b",
+   "balance": "49999730000000000000000",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    }
+   ],
+   "result": "text: ERC20: transfer amount exceeds balance",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "text: ERC20: transfer amount exceeds balance",
+    "text: ERC20: transfer amount exceeds balance"
+   ]
+  },
+  {
+   "expected": "USDS",
+   "symbol": "USDS",
+   "token": "0xdC035D45d973E3EC169d2276DDab16f1e407384F",
+   "holdersFound": 40,
+   "holder": "0xa188eec8f81263234da3622a406892f3d630f98c",
+   "recipient": "0xa78b8b738772dddfcc6dcdd3fb159abddc0795ee",
+   "balance": "6000000001820531877941",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: Usds/insufficient-balance",
+      "data": "0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000019557364732f696e73756666696369656e742d62616c616e636500000000000000"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: Usds/insufficient-balance",
+      "data": "0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000019557364732f696e73756666696369656e742d62616c616e636500000000000000"
+     }
+    }
+   ],
+   "result": "text: Usds/insufficient-balance",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "text: Usds/insufficient-balance",
+    "text: Usds/insufficient-balance"
+   ]
+  },
+  {
+   "expected": "FDUSD",
+   "symbol": "FDUSD",
+   "token": "0xc5f0f7b66764F6ec8C8Dff7BA683102295E16409",
+   "holdersFound": 25,
+   "holder": "0xc7543bbd3a3b17e9a369fec677eff936f1a76cfb",
+   "recipient": "0x7005b45de07e1b70dcd38ee3a708cfd88a6c7f8e",
+   "balance": "3005847580673149514031",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted: ERC20: transfer amount exceeds balance",
+      "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+     }
+    }
+   ],
+   "result": "text: ERC20: transfer amount exceeds balance",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "text: ERC20: transfer amount exceeds balance",
+    "text: ERC20: transfer amount exceeds balance"
+   ]
+  },
+  {
+   "expected": "PAXG",
+   "symbol": "PAXG",
+   "token": "0x45804880De22913dAFE09f4980848ECE6EcbAf78",
+   "holdersFound": 40,
+   "holder": "0x51c72848c68a965f66fa7a88855f9f7784502a7f",
+   "recipient": "0x5ae13baaef0620fdae1d355495dc51a17adb4082",
+   "balance": "374841768970344316832",
+   "raw": [
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted",
+      "data": "0x356680b7"
+     }
+    },
+    {
+     "error": {
+      "code": 3,
+      "message": "execution reverted",
+      "data": "0x356680b7"
+     }
+    }
+   ],
+   "result": "other error, no balance 0x356680b7",
+   "balanceInError": false,
+   "exact": false,
+   "providersAgree": true,
+   "results": [
+    "other error, no balance 0x356680b7",
+    "other error, no balance 0x356680b7"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "utc": "2026-12-23T12:11:22.518Z",
+ "chainId": "31337",
+ "genesis": "0x31f437da246cd62d170d90eeb4610477108ca8a56ef659ccc9e1b16a7ff77a1a",
+ "genesisTime": 1798027881,
+ "lastBlock": 79,
+ "versions": {
+  "node": "v22.24.0",
+  "hardhat": "2.30.0",
+  "openzeppelin": "5.6.1",
+  "confidential": "0.5.3",
+  "fhevm": "0.11.1",
+  "solc": "0.8.28"
+ },
+ "truth": {
+  "before": "8437",
+  "trade1": "100",
+  "after": "8337",
+  "trade2": "9000"
+ },
+ "rows": [
+  {
+   "design": "1 open token",
+   "step": "control: own balance",
+   "who": "Bank A",
+   "outcome": "8437"
+  },
+  {
+   "design": "1 open token",
+   "step": "ask for A balance",
+   "who": "Bank B",
+   "outcome": "8437"
+  },
+  {
+   "design": "1 open token",
+   "step": "pretend to be A, node checks identity",
+   "who": "Bank B",
+   "outcome": "REFUSED BY NODE: sender is not the caller"
+  },
+  {
+   "design": "1 open token",
+   "step": "pretend to be A, ordinary node",
+   "who": "Bank B",
+   "outcome": "8437"
+  },
+  {
+   "design": "1 open token",
+   "step": "raw storage, ordinary node",
+   "who": "Bank B",
+   "outcome": "8437"
+  },
+  {
+   "design": "1 open token",
+   "step": "trade 1 for 100",
+   "who": "both",
+   "outcome": "settled",
+   "tx": "0x4b60a90f00d3ba26f703fb2acc364f7d621936823c280173a97a17822dc0b239",
+   "block": 13
+  },
+  {
+   "design": "1 open token",
+   "step": "simulate trade 2 for 9000",
+   "who": "Bank B",
+   "outcome": "ERC20InsufficientBalance(0x70997970C51812dc3A010C7d01b50e0d17dc79C8, 8337, 9000)",
+   "learned": "EXACT BALANCE SEEN"
+  },
+  {
+   "design": "1 open token",
+   "step": "send trade 2 for 9000",
+   "who": "Bank B",
+   "outcome": "refused before mining"
+  },
+  {
+   "design": "1 open token",
+   "step": "after trade 2",
+   "who": "both",
+   "outcome": "bond 2 still with B, A cash 8337"
+  },
+  {
+   "design": "2 blocked lookups",
+   "step": "control: own balance",
+   "who": "Bank A",
+   "outcome": "8437"
+  },
+  {
+   "design": "2 blocked lookups",
+   "step": "ask for A balance",
+   "who": "Bank B",
+   "outcome": "BalanceReadDenied()"
+  },
+  {
+   "design": "2 blocked lookups",
+   "step": "pretend to be A, node checks identity",
+   "who": "Bank B",
+   "outcome": "REFUSED BY NODE: sender is not the caller"
+  },
+  {
+   "design": "2 blocked lookups",
+   "step": "pretend to be A, ordinary node",
+   "who": "Bank B",
+   "outcome": "8437"
+  },
+  {
+   "design": "2 blocked lookups",
+   "step": "raw storage, ordinary node",
+   "who": "Bank B",
+   "outcome": "8437"
+  },
+  {
+   "design": "2 blocked lookups",
+   "step": "trade 1 for 100",
+   "who": "both",
+   "outcome": "settled",
+   "tx": "0x4266d42b6522ca4113bc38e0755dabb0db2bd24a424f26e274095f52135441fd",
+   "block": 27
+  },
+  {
+   "design": "2 blocked lookups",
+   "step": "simulate trade 2 for 9000",
+   "who": "Bank B",
+   "outcome": "ERC20InsufficientBalance(0x70997970C51812dc3A010C7d01b50e0d17dc79C8, 8337, 9000)",
+   "learned": "EXACT BALANCE SEEN"
+  },
+  {
+   "design": "2 blocked lookups",
+   "step": "send trade 2 for 9000",
+   "who": "Bank B",
+   "outcome": "refused before mining"
+  },
+  {
+   "design": "2 blocked lookups",
+   "step": "after trade 2",
+   "who": "both",
+   "outcome": "bond 2 still with B, A cash 8337"
+  },
+  {
+   "design": "2 blocked lookups, fix A: quiet message",
+   "step": "control: own balance",
+   "who": "Bank A",
+   "outcome": "8437"
+  },
+  {
+   "design": "2 blocked lookups, fix A: quiet message",
+   "step": "ask for A balance",
+   "who": "Bank B",
+   "outcome": "BalanceReadDenied()"
+  },
+  {
+   "design": "2 blocked lookups, fix A: quiet message",
+   "step": "pretend to be A, node checks identity",
+   "who": "Bank B",
+   "outcome": "REFUSED BY NODE: sender is not the caller"
+  },
+  {
+   "design": "2 blocked lookups, fix A: quiet message",
+   "step": "pretend to be A, ordinary node",
+   "who": "Bank B",
+   "outcome": "8437"
+  },
+  {
+   "design": "2 blocked lookups, fix A: quiet message",
+   "step": "raw storage, ordinary node",
+   "who": "Bank B",
+   "outcome": "8437"
+  },
+  {
+   "design": "2 blocked lookups, fix A: quiet message",
+   "step": "trade 1 for 100",
+   "who": "both",
+   "outcome": "settled",
+   "tx": "0x4e713462bc8d702c169a4cf17425ce55d11dbcd883a783daab9a7a5006b75cda",
+   "block": 41
+  },
+  {
+   "design": "2 blocked lookups, fix A: quiet message",
+   "step": "simulate trade 2 for 9000",
+   "who": "Bank B",
+   "outcome": "TransferNotPossible()",
+   "learned": "no balance"
+  },
+  {
+   "design": "2 blocked lookups, fix A: quiet message",
+   "step": "send trade 2 for 9000",
+   "who": "Bank B",
+   "outcome": "refused before mining"
+  },
+  {
+   "design": "2 blocked lookups, fix A: quiet message",
+   "step": "after trade 2",
+   "who": "both",
+   "outcome": "bond 2 still with B, A cash 8337"
+  },
+  {
+   "design": "2 blocked lookups, fix B: lock first",
+   "step": "control: own balance",
+   "who": "Bank A",
+   "outcome": "8437"
+  },
+  {
+   "design": "2 blocked lookups, fix B: lock first",
+   "step": "ask for A balance",
+   "who": "Bank B",
+   "outcome": "BalanceReadDenied()"
+  },
+  {
+   "design": "2 blocked lookups, fix B: lock first",
+   "step": "pretend to be A, node checks identity",
+   "who": "Bank B",
+   "outcome": "REFUSED BY NODE: sender is not the caller"
+  },
+  {
+   "design": "2 blocked lookups, fix B: lock first",
+   "step": "pretend to be A, ordinary node",
+   "who": "Bank B",
+   "outcome": "8437"
+  },
+  {
+   "design": "2 blocked lookups, fix B: lock first",
+   "step": "raw storage, ordinary node",
+   "who": "Bank B",
+   "outcome": "8437"
+  },
+  {
+   "design": "2 blocked lookups, fix B: lock first",
+   "step": "trade 1 for 100",
+   "who": "both",
+   "outcome": "settled",
+   "tx": "0x8667d9379adc2327480f3e6668d4ed571fd8836bbe6bdc2fc75d414414bd0bdd",
+   "block": 55
+  },
+  {
+   "design": "2 blocked lookups, fix B: lock first",
+   "step": "simulate trade 2 for 9000",
+   "who": "Bank B",
+   "outcome": "CashNotLocked()",
+   "learned": "no balance"
+  },
+  {
+   "design": "2 blocked lookups, fix B: lock first",
+   "step": "send trade 2 for 9000",
+   "who": "Bank B",
+   "outcome": "refused before mining"
+  },
+  {
+   "design": "2 blocked lookups, fix B: lock first",
+   "step": "after trade 2",
+   "who": "both",
+   "outcome": "bond 2 still with B, A cash 8337"
+  },
+  {
+   "design": "3 encrypted balances",
+   "step": "control: own balance",
+   "who": "Bank A",
+   "outcome": "8437"
+  },
+  {
+   "design": "3 encrypted balances",
+   "step": "ask for A balance",
+   "who": "Bank B",
+   "outcome": "decryption refused",
+   "sees": "a 32-byte handle"
+  },
+  {
+   "design": "3 encrypted balances",
+   "step": "trade 1 for 100",
+   "who": "Bank B",
+   "outcome": "status 1, bond 1 with A, B cash decryption refused to 100",
+   "tx": "0x4675ef19d9943b95256f5ecde21e1f70840db894472e71e25613d29026585b8d"
+  },
+  {
+   "design": "3 encrypted balances",
+   "step": "trade 2 for 9000",
+   "who": "Bank B",
+   "outcome": "status 1, bond 2 with A, B cash 100 to 100",
+   "tx": "0xd30c87005cdba16d6442986c64066c7e0569b12bd8ea21094d9ddaa409ecdb9b"
+  },
+  {
+   "design": "3 encrypted balances, fix B: lock first",
+   "step": "control: own balance",
+   "who": "Bank A",
+   "outcome": "8437"
+  },
+  {
+   "design": "3 encrypted balances, fix B: lock first",
+   "step": "ask for A balance",
+   "who": "Bank B",
+   "outcome": "decryption refused",
+   "sees": "a 32-byte handle"
+  },
+  {
+   "design": "3 encrypted balances, fix B: lock first",
+   "step": "trade 1 for 100",
+   "who": "Bank B",
+   "outcome": "status 1, bond 1 with A, B cash decryption refused to 100, funding flag for B: true, for an outsider: refused",
+   "tx": "0x2fd7a7072d31a96f7007ca247dfe5160d7e3d030e18db3ecb16bec99011a8c59"
+  },
+  {
+   "design": "3 encrypted balances, fix B: lock first",
+   "step": "trade 2 for 9000",
+   "who": "Bank B",
+   "outcome": "status 1, bond 2 with B, B cash 100 to 100, funding flag for B: false, for an outsider: refused",
+   "tx": "0x963b044b2939b07cd07c8eeb3c56dc28fa1b53c79e1c562a1b5798e63c940fa2"
+  }
+ ]
+}
