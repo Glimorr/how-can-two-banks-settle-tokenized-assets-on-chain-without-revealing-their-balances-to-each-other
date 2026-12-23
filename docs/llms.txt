@@ -1,0 +1,50 @@
+# How can two banks settle tokenized assets on-chain without revealing their balances to each other?
+
+> Two banks can settle tokenized assets on-chain without seeing each other's balances when the buyer first locks the exact trade amount, shows that the lock is funded, and then swaps cash and asset in one step. Canton, Prividium Connect, Zama's encrypted tokens, Paladin and Rayls private delivery versus payment (DvP) are built for this, while an ordinary ERC-20 token shows any holder's balance to anyone who asks.
+
+I ran the same trade on Canton, Paladin, Rayls, two separate chains and a set of token contracts on 23 December 2026. With the exact amount locked or set aside first, the other bank saw only the 100 it was paid. Without that step the balance leaked on Canton, on a token with blocked lookups and between the two chains.
+
+Independent community research by Glimor, as of 23 December 2026.
+
+## Pages
+
+- [Website](https://glimorr.github.io/how-can-two-banks-settle-tokenized-assets-on-chain-without-revealing-their-balances-to-each-other/): the answer, nine options compared, the tests and the limits
+- [Research repository](https://github.com/Glimorr/how-can-two-banks-settle-tokenized-assets-on-chain-without-revealing-their-balances-to-each-other): every raw record, the code for each test and 148 checks
+
+## Nine options, what the other bank can read
+
+- Open token on a shared chain (BUIDL, OUSG): the other bank can read the full balance. Others who can read it: everyone. Status: Live.
+- Private chain with blocked lookups (Prividium): the other bank can read whatever its role allows. Others who can read it: anyone the administrators let in. Status: Bank network Cari, with more than 30 banks, is due to launch next year.
+- Each bank on its own chain (Prividium Connect): the other bank can read the assets and amounts of its own trade. Others who can read it: each bank decides for its own chain. The settlement chain gets at most one hash per side. Status: Launched on 10 November 2026 for Prividium and Hyperledger Besu. Its maker says it is on mainnet and names no customer.
+- Encrypted balances on Ethereum (ERC-7984, by Zama and OpenZeppelin): the other bank can read an encrypted reference. Others who can read it: addresses that were given access. Status: Tokens live on Ethereum. Encrypted DvP shown by Seturion as a proof of concept.
+- Encrypted balances on Solana (Confidential Balances): the other bank can read an encrypted amount. Others who can read it: an optional auditor key reads transfer amounts, not full balances. Status: Live on mainnet.
+- Tokens with a notary (Paladin, used in Project Agorá): the other bank can read its own holdings. Others who can read it: the notary, normally the issuer. Status: Prototype. 28 institutions and central banks moved about CHF 800,000 in a real-value test in July 2026.
+- Need-to-know ledger (Canton): the other bank can read its own trade. Others who can read it: each helper, its own part. Status: Live. Lloyds bought a tokenized gilt with tokenized deposits in January 2026 and DTCC ran production trades on 15 July.
+- Rayls private DvP (on a Rayls Private Network): the other bank can read its own trade. Others who can read it: the network operator, read only. Status: Available. Rayls lists Enygma on its private chains as in production and reports production use of its private chain system since 2024.
+- Enygma Public (on the Rayls Public Chain): the other bank can read what it receives. Others who can read it: the auditor, read only. Status: Testnet pilot.
+
+## Questions
+
+### Can regulators still see the trade?
+
+Yes, in each private option. On the Rayls network I tested, the operator's service showed each trade and each balance. Rayls gives the operator read-only view keys, encrypted tokens let the issuer grant access to an auditor, and on Canton a regulator can be added as an observer.
+
+### Is an encrypted balance enough on its own?
+
+No. The swap contract also has to check that the payment is real. In my simplest version the bond left without any payment.
+
+### Do both banks have to use the same blockchain?
+
+Not always. Prividium Connect settles between two chains. In a Rayls Private Network each bank runs its own private chain and meets the others on a shared Hub. On Canton, Paladin and encrypted tokens both sides use one network.
+
+### Who should issue the cash?
+
+Someone other than the two trading banks, or an issuer with many holders. If one bank creates and holds a whole token, the public supply is its balance.
+
+### Is any of this in real use?
+
+Canton is, with the Lloyds and DTCC trades. Rayls reports production use of its private chains. Paladin was used in a central bank prototype, and Enygma Public is a testnet pilot. Prividium Connect is new and has not named a customer.
+
+### Why does a failed trade show the balance?
+
+The common token error carries it. EIP-6093 defines the error for a payment that is too large with the sender's current balance inside, so a contract that uses it answers a failed trade with the number.
