@@ -4,7 +4,7 @@ Two banks can settle tokenized assets on-chain without showing each other their 
 
 I tested this on 23 December 2026. On Canton, on Paladin, on Rayls and with each bank on its own chain, the other bank saw only the 100 it was paid once the exact amount was set aside or locked first. Without that step the balance can leak. On Canton Bank B also saw the 8,337 Bank A had left. On a token with blocked lookups, and again with two separate chains, a trade that Bank A could not pay gave Bank B the same number.
 
-Independent community research by Glimor, as of 23 December 2026.
+Independent research by Glimor, as of 23 December 2026.
 
 ![Cover. How can two banks settle tokenized assets on-chain without revealing their balances to each other? A card shows Bank B receiving 100 and one bond while Bank A's balance stays hidden.](figures/cover.png)
 

@@ -4,7 +4,7 @@
 
 I ran the same trade on Canton, Paladin, Rayls, two separate chains and a set of token contracts on 23 December 2026. With the exact amount locked or set aside first, the other bank saw only the 100 it was paid. Without that step the balance leaked on Canton, on a token with blocked lookups and between the two chains.
 
-Independent community research by Glimor, as of 23 December 2026.
+Independent research by Glimor, as of 23 December 2026.
 
 ## Pages
 
