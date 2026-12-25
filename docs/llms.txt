@@ -10,6 +10,10 @@ Independent research by Glimor, as of 23 December 2026.
 
 - [Website](https://glimorr.github.io/how-can-two-banks-settle-tokenized-assets-on-chain-without-revealing-their-balances-to-each-other/): the answer, nine options compared, the tests and the limits
 - [Research repository](https://github.com/Glimorr/how-can-two-banks-settle-tokenized-assets-on-chain-without-revealing-their-balances-to-each-other): every raw record, the code for each test and 148 checks
+- [Full article on Medium](https://medium.com/@Glimor/how-can-two-banks-settle-tokenized-assets-on-chain-without-revealing-their-balances-to-each-other-ee39e8b89cd0): the same research as one long read
+- [Short version on Binance Square](https://www.binance.com/en/square/post/402480205861147): the answer and the test in one post
+- [Film, 1:59](https://www.youtube.com/watch?v=Z2MsPX2z0Yg): How can two banks settle tokenized assets on-chain without revealing their balances to each other?
+- [Film, 1:38](https://www.youtube.com/watch?v=MMYYD3kqi1w): Can a failed trade reveal a bank's balance on-chain?
 
 ## Nine options, what the other bank can read
 
@@ -20,7 +24,7 @@ Independent research by Glimor, as of 23 December 2026.
 - Encrypted balances on Solana (Confidential Balances): the other bank can read an encrypted amount. Others who can read it: an optional auditor key reads transfer amounts, not full balances. Status: Live on mainnet.
 - Tokens with a notary (Paladin, used in Project Agorá): the other bank can read its own holdings. Others who can read it: the notary, normally the issuer. Status: Prototype. 28 institutions and central banks moved about CHF 800,000 in a real-value test in July 2026.
 - Need-to-know ledger (Canton): the other bank can read its own trade. Others who can read it: each helper, its own part. Status: Live. Lloyds bought a tokenized gilt with tokenized deposits in January 2026 and DTCC ran production trades on 15 July.
-- Rayls private DvP (on a Rayls Private Network): the other bank can read its own trade. Others who can read it: the network operator, read only. Status: Available. Rayls lists Enygma on its private chains as in production and reports production use of its private chain system since 2024.
+- Rayls private DvP (on a Rayls Private Network): the other bank can read its own trade. Others who can read it: the network operator, read only. Status: Available. Rayls lists Enygma on its private chains as in production and names Núclea as a production user of Rayls since June 2024, without saying which product it uses.
 - Enygma Public (on the Rayls Public Chain): the other bank can read what it receives. Others who can read it: the auditor, read only. Status: Testnet pilot.
 
 ## Questions

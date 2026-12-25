@@ -75,4 +75,4 @@ scripts/connect/run.sh my-two-chains-result.json
 ```
 It downloads ZKsync's open demo at a fixed commit, starts two new chains and a local Ethereum, runs the four cases, prints what Bank B learned and removes everything. Compare with `evidence/two-chains/run-1.json`.
 
-**12. The plans and their timestamps.** `ots verify timestamps/PROTOCOL-ADDENDUM.md.ots -f PROTOCOL-ADDENDUM.md`, and the same for the addenda 2, 3 and 4, with the [OpenTimestamps client](https://opentimestamps.org/). The proof is complete once the calendars have written it to Bitcoin, normally within a day. Before that, `ots upgrade` reports it as pending.
+**12. The plans and their timestamps.** `ots verify timestamps/PROTOCOL-ADDENDUM.md.ots -f PROTOCOL-ADDENDUM.md`, and the same for the addenda 2, 3 and 4, with the [OpenTimestamps client](https://opentimestamps.org/). All four are confirmed in Bitcoin blocks 981,310 to 981,335, mined between 13:40 and 18:28 UTC on 23 December 2026. The calendars received the hashes earlier, at the times in CHANGES.md.

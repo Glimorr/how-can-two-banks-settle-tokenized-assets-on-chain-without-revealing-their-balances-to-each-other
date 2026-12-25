@@ -27,3 +27,4 @@ The fifth plan, [PROTOCOL-ADDENDUM-4.md](PROTOCOL-ADDENDUM-4.md), covers two ban
 12. **Both runs followed the plan.** They used new chains, gave the same results and matched what I expected. Nothing changed after the plan.
 
 13. **One line changed after publishing.** Canton refused to start on GitHub's computers, because it asks for a fixed protocol version there. The start line in `scripts/canton/run.sh` now avoids that. No test and no result changed.
+14. **Added on 25 December 2026.** Links to the films, the article and the short version. The four timestamp files are now the finished ones, confirmed in Bitcoin. The line on Rayls in production has a new source, because the old link had an invalid certificate. The website line on atomic DvP now leaves out Solana, whose DvP program does not cover hidden amounts. No test and no result changed.
